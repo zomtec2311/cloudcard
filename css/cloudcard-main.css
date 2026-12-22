@@ -27,17 +27,17 @@
 	width: 500px;
 }
 
+.scrollable {
+	width: 80%;
+	max-height: 300px;
+	overflow: auto;
+	scrollbar-width: thin;
+}
 
-
-
-
-
-
-
-
-
-
-
+.scrollable::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
 
 /* Colors: Default (blue) */
 .toggle-radio > input + label {color: grey; background:#f5f5f5; border:1px solid rgba(0, 0, 0, 0.2); border-width:1px 1px 0 1px;}
