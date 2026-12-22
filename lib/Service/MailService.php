@@ -32,14 +32,18 @@ use OCA\CloudCard\Db\Card;
 use OCP\IURLGenerator;
 use OCP\IUserManager;
 use OCP\Mail\IMailer;
+use OCP\IL10N;
 
 class MailService {
     public function __construct(
         private IMailer $mailer,
         private IURLGenerator $urlGenerator,
         private IUserManager $userManager,
-        private ImageService $imageService
-    ) {}
+        private ImageService $imageService,
+        private IL10N $l,
+    ) {
+      $this->l = $l;
+    }
 
     public function sendCard(Card $card, string $mode = 'link'): void {
         $sender = $this->userManager->get($card->getSenderId());
@@ -51,7 +55,8 @@ class MailService {
 
         $message = $this->mailer->createMessage();
         $message->setTo([$card->getRecipientEmail()]);
-        $message->setSubject(sprintf('Du hast eine Grußkarte von %s erhalten!', $senderName));
+        //$message->setSubject(sprintf('Du hast eine Grußkarte von %s erhalten', $senderName));
+        $message->setSubject($this->l->t('You received a greeting card from %1$s', [$senderName]));
 
         if ($mode === 'html') {
             $file = $card->getImageType() === 'template'
@@ -67,19 +72,19 @@ class MailService {
             $imageSrc = is_string($cid) && $cid !== '' ? $cid : ('cid:' . $file->getName());
 
             $htmlBody = $this->buildFullHtmlCard($senderName, $card->getMessage(), $imageSrc, $cardUrl);
-            $plainBody = sprintf(
-                "Hallo!\n\n%s hat dir eine Grußkarte geschickt:\n\n%s\n\nIm Browser ansehen: %s",
-                $senderName,
-                $card->getMessage(),
-                $cardUrl
-            );
+            $plainBody = $this->l->t('Hello!\n\n%1$s has sent you a greeting card:\n\n%2$s\n\nView in the browser: %3$s', [$senderName, $card->getMessage(), $cardUrl]);
+            //
         } else {
             $htmlBody = $this->buildLinkHtmlMail($senderName, $cardUrl);
+            /*
             $plainBody = sprintf(
                 "Hallo!\n\n%s hat dir eine persönliche Grußkarte geschickt.\n\nHier öffnen: %s",
                 $senderName,
                 $cardUrl
             );
+            */
+            $plainBody = $this->l->t('Hello!\n\n%1$s sent you a personal greeting card. Open here: %2$s', [$senderName, $cardUrl]);
+
         }
 
         $message->setHtmlBody($htmlBody);
@@ -87,7 +92,7 @@ class MailService {
 
         $failed = $this->mailer->send($message);
         if (!empty($failed)) {
-            throw new \RuntimeException('E-Mail konnte nicht zugestellt werden an: ' . implode(', ', $failed));
+            throw new \RuntimeException('E-mail could not be delivered to: ' . implode(', ', $failed));
         }
     }
 
@@ -102,13 +107,13 @@ class MailService {
   <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 560px; margin: 0 auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
     <tr>
       <td style="padding: 32px; text-align: center;">
-        <h2 style="margin-top: 0; color: #222;">Eine Grußkarte für dich!</h2>
+        <h2 style="margin-top: 0; color: #222;">{$this->l->t('A greeting card for you!')}</h2>
         <p style="color: #555; font-size: 16px; line-height: 1.5;">
-          <strong>{$safeSender}</strong> hat dir eine persönliche Grußkarte über CloudCard gesendet.
+         {$this->l->t('%1$s%2$s%3$s sent you a personal greeting card via CloudCard.', ['<strong>', $safeSender, '</strong>'])}
         </p>
         <p style="margin: 28px 0;">
           <a href="{$safeUrl}" style="background-color: #0082c9; color: #ffffff; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block;">
-            Grußkarte öffnen
+          {$this->l->t('Open greeting card')}
           </a>
         </p>
       </td>
@@ -132,18 +137,18 @@ HTML;
   <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.1);">
     <tr>
       <td>
-        <img src="{$safeImg}" alt="Grußkarte" style="width: 100%; height: auto; display: block;">
+        <img src="{$safeImg}" alt="{$this->l->t('Greeting card')}" title="{$this->l->t('Greeting card')}" style="width: 100%; height: auto; display: block;">
       </td>
     </tr>
     <tr>
       <td style="padding: 28px 32px; color: #222; font-size: 16px; line-height: 1.6;">
         <p style="margin-top: 0;">{$safeText}</p>
-        <p style="margin-bottom: 0; color: #666; font-size: 14px;">Herzliche Grüße,<br><strong>{$safeSender}</strong></p>
+        <p style="margin-bottom: 0; color: #666; font-size: 14px;">{$this->l->t('This greeting card was sent from %1$s%2$s%3$s via CloudCard.', ['<strong>', $safeSender, '</strong>'])}</p>
       </td>
     </tr>
     <tr>
       <td style="padding: 16px 32px; background-color: #fafafa; text-align: center; font-size: 12px; color: #888;">
-        Wird das Bild nicht angezeigt? <a href="{$safeUrl}" style="color: #0082c9;">Karte im Browser öffnen</a>
+        {$this->l->t('Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s', ['<a href="', $safeUrl, '" style="color: #0082c9;">', '</a>'])}
       </td>
     </tr>
   </table>

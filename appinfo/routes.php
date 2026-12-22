@@ -31,6 +31,7 @@ return [
         ['name' => 'admin#listTemplates', 'url' => '/api/admin/templates', 'verb' => 'GET'],
         ['name' => 'admin#uploadTemplate', 'url' => '/api/admin/templates', 'verb' => 'POST'],
         ['name' => 'admin#deleteTemplate', 'url' => '/api/admin/templates/{filename}', 'verb' => 'DELETE'],
+        ['name' => 'admin#getAppFolder', 'url' => '/api/admin/templatepath', 'verb' => 'GET'],
         ['name' => 'card#listTemplates', 'url' => '/api/templates', 'verb' => 'GET'],
         ['name' => 'card#getTemplateImage', 'url' => '/api/templates/{filename}', 'verb' => 'GET'],
         ['name' => 'card#getUserPhotoPreview', 'url' => '/api/photo/{fileId}', 'verb' => 'GET'],

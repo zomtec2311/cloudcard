@@ -33,12 +33,14 @@ use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\IAppConfig;
+use OCP\IConfig;
 use OCP\IRequest;
 
 class AdminController extends Controller {
     public function __construct(
         string $appName,
         IRequest $request,
+        private IConfig $iconfig,
         private ImageService $imageService,
         private IAppConfig $config
     ) {
@@ -49,6 +51,12 @@ class AdminController extends Controller {
         return new DataResponse([
             'retentionDays' => (int)$this->config->getValueString('cloudcard', 'retention_days', '30'),
             'templates' => $this->imageService->listTemplates(),
+        ]);
+    }
+
+    public function getAppFolder(): DataResponse {
+        return new DataResponse([
+            'templatepath' => $this->iconfig->getSystemValue('datadirectory') . '/appdata_' . $this->iconfig->getSystemValue('instanceid') . '/cloudcard/img/',
         ]);
     }
 

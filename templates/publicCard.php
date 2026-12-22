@@ -31,8 +31,8 @@ $urlGenerator = \OCP\Server::get(\OCP\IURLGenerator::class);
 <div style="max-width: 680px; margin: 40px auto; background: var(--color-main-background); border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,0.12); overflow: hidden;">
     <?php if ($card === null): ?>
         <div style="padding: 40px; text-align: center; color: #000000">
-            <h2>Grußkarte nicht gefunden</h2>
-            <p>Dieser Link ist ungültig oder die Karte ist bereits abgelaufen.</p>
+            <h2>Greeting card not found</h2>
+            <p>This link is invalid or the card has already expired.</p>
         </div>
     <?php else: ?>
         <?php

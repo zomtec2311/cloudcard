@@ -75,7 +75,7 @@ class CleanupExpiredCardsJob extends TimedJob {
                 } catch (\Throwable $e) {
                     $fileDeleted = false;
                     $this->logger->warning(
-                        'CloudCard cleanup: Konnte Kartenbild ' . $filename . ' für Karte ' . $card->getId() . ' nicht löschen: ' . $e->getMessage(),
+                        'CloudCard cleanup: Could not delete card image ' . $filename . ' for card ' . $card->getId() . ' : ' . $e->getMessage(),
                         [
                             'app' => 'cloudcard',
                             'exception' => $e,
@@ -93,7 +93,7 @@ class CleanupExpiredCardsJob extends TimedJob {
             $this->cardMapper->delete($card);
         } catch (\Throwable $e) {
             $this->logger->error(
-                'CloudCard cleanup: Konnte Karte ' . $card->getId() . ' nicht löschen: ' . $e->getMessage(),
+                'CloudCard cleanup: Could not delete card ' . $card->getId() . ' : ' . $e->getMessage(),
                 [
                     'app' => 'cloudcard',
                     'exception' => $e,

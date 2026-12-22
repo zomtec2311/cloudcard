@@ -72,7 +72,7 @@ class ImageService {
     public function getTemplateFile(string $filename): ISimpleFile {
         $safeName = basename($filename);
         if ($safeName === '' || $safeName !== $filename) {
-            throw new \InvalidArgumentException('Ungültiger Vorlagen-Dateiname');
+            throw new \InvalidArgumentException('Invalid template filename');
         }
 
         $folder = $this->getOrCreateFolder(self::TEMPLATES_FOLDER);
@@ -82,7 +82,7 @@ class ImageService {
     public function getCardFile(string $filename): ISimpleFile {
         $safeName = basename($filename);
         if ($safeName === '' || $safeName !== $filename) {
-            throw new \InvalidArgumentException('Ungültiger Kartenbild-Dateiname');
+            throw new \InvalidArgumentException('Invalid card image filename');
         }
 
         $folder = $this->getOrCreateFolder(self::CARDS_FOLDER);
@@ -94,14 +94,14 @@ class ImageService {
         $nodes = $userFolder->getById($fileId);
 
         if (empty($nodes) || !($nodes[0] instanceof File)) {
-            throw new NotFoundException('Ausgewähltes Foto nicht gefunden');
+            throw new NotFoundException('Selected photo not found');
         }
 
         /** @var File $sourceFile */
         $sourceFile = $nodes[0];
         $mime = $sourceFile->getMimeType();
         if (!in_array($mime, self::ALLOWED_MIMES, true)) {
-            throw new \InvalidArgumentException('Nicht unterstütztes Bildformat: ' . $mime);
+            throw new \InvalidArgumentException('Unsupported image format: ' . $mime);
         }
 
         $ext = match ($mime) {
@@ -118,7 +118,7 @@ class ImageService {
             $targetFile = $cardsFolder->newFile($targetFilename);
             $targetFile->putContent($sourceFile->getContent());
         } catch (NotPermittedException $e) {
-            throw new \RuntimeException('Kartenbild konnte nicht gespeichert werden: ' . $e->getMessage(), 0, $e);
+            throw new \RuntimeException('Card image could not be stored: ' . $e->getMessage(), 0, $e);
         }
 
         return $targetFilename;
@@ -126,7 +126,7 @@ class ImageService {
 
     public function saveTemplate(string $filename, string $content, string $mimeType): string {
     if (!in_array($mimeType, self::ALLOWED_MIMES, true)) {
-        throw new \InvalidArgumentException('Nicht unterstütztes Bildformat: ' . $mimeType);
+        throw new \InvalidArgumentException('Unsupported image format: ' . $mimeType);
     }
 
     $ext = match ($mimeType) {
@@ -154,7 +154,7 @@ class ImageService {
 public function deleteTemplate(string $filename): void {
     $safeName = basename($filename);
     if ($safeName === '' || $safeName !== $filename) {
-        throw new \InvalidArgumentException('Ungültiger Vorlagen-Dateiname');
+        throw new \InvalidArgumentException('Invalid template filename');
     }
 
     $folder = $this->getOrCreateFolder(self::TEMPLATES_FOLDER);

@@ -120,15 +120,15 @@ class CardController extends Controller {
         $message = trim($message);
 
         if (!filter_var($recipientEmail, FILTER_VALIDATE_EMAIL)) {
-            return new DataResponse(['error' => 'Ungültige E-Mail-Adresse'], Http::STATUS_BAD_REQUEST);
+            return new DataResponse(['error' => 'Invalid e-mail address'], Http::STATUS_BAD_REQUEST);
         }
 
         if ($message === '') {
-            return new DataResponse(['error' => 'Bitte einen Grußtext eingeben'], Http::STATUS_BAD_REQUEST);
+            return new DataResponse(['error' => 'Please enter a greeting text'], Http::STATUS_BAD_REQUEST);
         }
 
         if (!in_array($imageType, ['template', 'custom'], true)) {
-            return new DataResponse(['error' => 'Ungültiger Motiv-Typ'], Http::STATUS_BAD_REQUEST);
+            return new DataResponse(['error' => 'Invalid motive type'], Http::STATUS_BAD_REQUEST);
         }
 
         if (!in_array($sendMode, ['link', 'html'], true)) {
@@ -144,7 +144,7 @@ class CardController extends Controller {
                 $this->imageService->getTemplateFile($templateFilename);
                 $storedFilename = basename($templateFilename);
             } else {
-                return new DataResponse(['error' => 'Kein gültiges Motiv ausgewählt'], Http::STATUS_BAD_REQUEST);
+                return new DataResponse(['error' => 'No valid motive selected'], Http::STATUS_BAD_REQUEST);
             }
 
             //$retentionDays = max(0, (int)$this->config->getValueString('cloudcard', 'retention_days', '30'));

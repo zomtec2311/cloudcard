@@ -28,6 +28,5 @@ script('cloudcard', 'cloudcard-admin');
 style('cloudcard', 'cloudcard-admin');
 ?>
 <div id="cloudcard-admin" class="section">
-    <h2>CloudCard – Motive verwalten</h2>
     <div id="cloudcard-admin-app"></div>
 </div>
