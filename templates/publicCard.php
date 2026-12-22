@@ -43,7 +43,7 @@ $urlGenerator = \OCP\Server::get(\OCP\IURLGenerator::class);
         <img src="<?= p($imageUrl) ?>"
              alt="Grußkarte"
              style="width: 100%; height: auto; display: block;">
-        <div style="padding: 32px; font-size: 1.15em; line-height: 1.6; white-space: pre-wrap; color: #000000;">
+        <div style="background: var(--color-main-background); padding: 32px; font-size: 1.15em; line-height: 1.6; white-space: pre-wrap; color: var(--color-main-text);">
             <?= p($card->getMessage()) ?>
         </div>
     <?php endif; ?>
