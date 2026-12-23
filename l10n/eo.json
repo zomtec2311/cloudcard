@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Vi ricevis salutkarton de %1$s",
+        "A greeting card for you!": "Bonvenon karto por vi!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s sendis al vi personan salutkarton per CloudCard.",
+        "Open greeting card": "Malfermu salutkarton",
+        "Greeting card": "Salutu karton",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Tiu salutkarto estis sendita de %1$s%2$s%3$s per CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Ĉu la bildo ne estas montrita? %1$s%2$s%3$s Open-karto en retumilo%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

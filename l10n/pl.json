@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Otrzymałeś kartkę powitalną od %1$s",
+        "A greeting card for you!": "Kartka powitalna dla ciebie!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s wysłało ci osobistą kartkę powitalną za pośrednictwem CloudCard.",
+        "Open greeting card": "Otwórz kartę powitalną",
+        "Greeting card": "Karta powitalna",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Ta karta została wysłana z %1$s%2$s%3$s przez CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Czy obraz nie jest wyświetlany? %1$s%2$s%3$s Karta otwarta w przeglądarce %4$s"
+    },
+    "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
+}

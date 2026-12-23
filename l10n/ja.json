@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "%1$sの挨拶状を受け取りました",
+        "A greeting card for you!": "ご挨拶カードをプレゼント!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s は、CloudCard 経由で個人挨拶状をお送りしました.",
+        "Open greeting card": "挨拶状を開く",
+        "Greeting card": "ご挨拶カード",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "この挨拶状はクラウドカードで%1$s%2$s%3$sから送られました.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "画像は表示されませんか? ブラウザで%1$s%2$s%3$sオープンカード%4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

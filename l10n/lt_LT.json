@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Jus pasveikino %1$s kortelė",
+        "A greeting card for you!": "Sveikinimo kortelė Jums!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s atsiuntė jums asmeninę atviruką per CloudCard.",
+        "Open greeting card": "@ info: tooltip",
+        "Greeting card": "Sveikinimo kortelė",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Sveikinimo kortelė buvo išsiųsta iš %1$s%2$s%3$s per CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "NAME OF TRANSLATORS %1$s%2$s%3$s Atverti kortelę naršyklėje"
+    },
+    "pluralForm": "nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2);"
+}

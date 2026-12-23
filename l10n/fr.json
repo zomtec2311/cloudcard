@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Vous avez reçu une carte de vœux de %1$s",
+        "A greeting card for you!": "Une carte de voeux pour vous !",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s vous a envoyé une carte de vœux personnelle via CloudCard.",
+        "Open greeting card": "Ouvrir la carte de vœux",
+        "Greeting card": "Carte de voeux",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Cette carte de vœux a été envoyée depuis %1$s%2$s%3$s via CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "L'image n'est-elle pas affichée? %1$s%2$s%3$s Ouvrir la carte dans le navigateur%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=(n != 1);"
+}

@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "%1$s'dan bir selam kartı aldın",
+        "A greeting card for you!": "Sizin için bir selam kartı!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s sizi CloudCard aracılığıyla kişisel bir selam kartı gönderdi.",
+        "Open greeting card": "Açık selam kartı",
+        "Greeting card": "Greeting kartı",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Bu selam kartı, %1$s%2$s%3$s'den CloudCard aracılığıyla gönderildi.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Görüntü gösterilmez mi? %1$s%2$s%3$s Açık kart tarayıcı%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Jūs saņēmāt %1$s apsveikuma kartīti",
+        "A greeting card for you!": "Apsveikuma kartīte!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s nosūtīja jums personīgo apsveikuma karti caur CloudCard.",
+        "Open greeting card": "Atvērt apsveikuma kartīti",
+        "Greeting card": "Apsveikuma kartīte",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Šī apsveikuma kartīte tika nosūtīta no %1$s%2$s%3$s caur CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Vai attēls nav redzams? %1$s%2$s%3$s Atvērt karti pārlūkā%4$s"
+    },
+    "pluralForm": "nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);"
+}

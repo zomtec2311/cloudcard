@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "당신은 %1$s에서 인사 카드를 받았습니다",
+        "A greeting card for you!": "감사합니다!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s는 CloudCard를 통해 개인 인사카드를 보냈습니다.",
+        "Open greeting card": "본문 바로가기",
+        "Greeting card": "인사말 카드",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "이 인사말 카드는 CloudCard를 통해 %1$s%2$s%3$s에서 보내졌습니다.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "이미지가 표시되지 않습니까? %1$s%2$s%3$s 오픈 카드 browser%4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

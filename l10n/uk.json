@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Ви отримали листівку від %1$s",
+        "A greeting card for you!": "Привітання з вами!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s відправив Вам персональну листівку через CloudCard.",
+        "Open greeting card": "Відкрити карту привітання",
+        "Greeting card": "Вітальна картка",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Ця вітальня була відправлена з %1$s%2$s%3$s через CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Чи не відображається зображення? %1$s%2$s%3$s Відкрити карту в браузері%4$s"
+    },
+    "pluralForm": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
+}

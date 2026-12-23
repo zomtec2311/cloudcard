@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Bạn nhận được một bưu thiếp từ %1$s",
+        "A greeting card for you!": "Có thiệp chào mừng!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s gửi cho bạn một bưu thiếp chào hỏi cá nhân qua CloudCard.",
+        "Open greeting card": "Mở thiệp chào mừng",
+        "Greeting card": "Gởi thiếp",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Thẻ chào mừng này được gửi từ %1$s%2$s%3$s qua CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Hình này không được hiển thị sao? Thẻ mở %1$s%2$s%3$s trong trình duyệt%4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

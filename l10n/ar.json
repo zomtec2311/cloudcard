@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "لقد تلقيت بطاقة تحية من زيا",
+        "A greeting card for you!": "بطاقة تحية لك!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "(زي زي دي) أرسل لك بطاقة تحية شخصية عبر (كلاود كارد).",
+        "Open greeting card": "بطاقة الترحيب المفتوحة",
+        "Greeting card": "بطاقة التحية",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "هذه البطاقة تم إرسالها من (سي زي دي) عبر (كلاود كارد).",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "هل الصورة لا تظهر؟ %1$s%2$s%3$s Open card in browser%4$s"
+    },
+    "pluralForm": "nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));"
+}

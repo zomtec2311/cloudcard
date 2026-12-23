@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Prejeli ste čestitko od %1$s",
+        "A greeting card for you!": "Pozdravnica za vas!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s vam je preko CloudCarda poslal osebno voščilnico.",
+        "Open greeting card": "Odpri pozdravno kartico",
+        "Greeting card": "Pozdravna karta",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Ta voščilnica je bila poslana iz %1$s%2$s%3$s preko CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Ali slika ni prikazana? %1$s%2$s%3$s Odpri kartico v brskalniku%4$s"
+    },
+    "pluralForm": "nplurals=4; plural=(n % 100 == 1) ? 0 : ((n % 100 == 2) ? 1 : ((n % 100 == 3 || n % 100 == 4) ? 2 : 3));"
+}

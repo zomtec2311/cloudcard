@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Heu rebut una targeta de salutació de %1$s",
+        "A greeting card for you!": "Una targeta de salutació per a tu!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s us ha enviat una targeta de salutació personal via CloudCard.",
+        "Open greeting card": "Obre la targeta de salutació",
+        "Greeting card": "Targeta de salutació",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Aquesta targeta de salutació va ser enviada de %1$s%2$s%3$s via CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "La imatge no és mostrada? %1$s%2$s%3$s Obre la targeta al navegador %4$s"
+    },
+    "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == 0) ? 1 : 2);"
+}

@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Dostali ste pozdrav od %1$s",
+        "A greeting card for you!": "Pozdrav pre teba!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s vám poslal osobnú pozdravovú kartu cez CloudCard.",
+        "Open greeting card": "Otvorená pozdravná karta",
+        "Greeting card": "Zdravím",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Táto pozdravová karta bola odoslaná z %1$s%2$s%3$s cez CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Nie je zobrazený obrázok? %1$s%2$s%3$s Otvoriť kartu v prehliadači%4$s"
+    },
+    "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);"
+}

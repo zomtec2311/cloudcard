@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "คุณได้รับการ์ดอวยพรจาก %1$s",
+        "A greeting card for you!": "การ์ดอวยพรสําหรับคุณ!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s ส่งการ์ดอวยพรส่วนตัวมาให้ทางคลาวด์คาร์ด.",
+        "Open greeting card": "เปิดการ์ดอวยพร",
+        "Greeting card": "บัตรอวยพร",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "บัตรอวยพรนี้ถูกส่งมาจาก %1$s%2$s%3$s ผ่านคลาวด์การ์ด.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ไม่แสดงภาพหรือไม่? นามบัตร %1$s%2$s%3$s ในเบราว์เซอร์ %4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "XTA থেকে প্রাপ্ত একটি তাস প্রাপ্ত হয়েছে",
+        "A greeting card for you!": "আপনার জন্য একটি অভিবাদন কার্ড!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "XNED... এর মাধ্যমে আপনার ব্যক্তিগত তাস পাঠানো হয়েছে ।.",
+        "Open greeting card": "কার্ড খোলো",
+        "Greeting card": "নমস্কার কার্ড",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "এই অভিবাদন কার্ড পাঠিয়েছে DURAD এর মাধ্যমে.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ছবিটি কি প্রদর্শিত হয়নি? XTAX Exple- র মধ্যে XTE খোলা কার্ড"
+    },
+    "pluralForm": "nplurals=2; plural=n > 1;"
+}

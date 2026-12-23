@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "%1$sren ongietorri-txartela jaso duzu",
+        "A greeting card for you!": "Agur-txartela zuretzat!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$sk agur-txartel pertsonala bidali dizu CloudCard bidez.",
+        "Open greeting card": "Ireki agurraren txartela",
+        "Greeting card": "Agur-txartela",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Agur-txartel hau %1$s%2$s%3$stik bidali dute CloudCard bidez.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Irudia ez da bistaratuko? %1$s%2$s%3$s Open card arakatzailean%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

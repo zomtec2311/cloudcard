@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Üdvözlőlapot kapott a %1$s-tól",
+        "A greeting card for you!": "Egy üdvözlőlapot!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "A %1$s%2$s%3$s egy személyes üdvözlőlapot küldött a CloudCardon keresztül.",
+        "Open greeting card": "Nyitott üdvözlőkártya",
+        "Greeting card": "Üdvözlőkártya",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Ezt az üdvözlőlapot a %1$s%2$s%3$s-ből a CloudCard-on keresztül küldték.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Nincs megjelenítve a kép? %1$s%2$s%3$s Nyitott kártya browser%4$s- ben"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

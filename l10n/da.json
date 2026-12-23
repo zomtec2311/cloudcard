@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Du modtog et lykønskningskort fra %1$s",
+        "A greeting card for you!": "Et lykønskningskort til dig!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s sendte dig et personligt lykønskningskort via CloudCard.",
+        "Open greeting card": "Åbn lykønskningskort",
+        "Greeting card": "Lykkekort",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Dette lykønskningskort blev sendt fra %1$s%2$s%3$s via CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Er billedet ikke vist? %1$s%2$s%3$s Åbn kort i browser%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

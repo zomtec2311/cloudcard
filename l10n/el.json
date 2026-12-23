@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Λάβατε μια κάρτα από το %1$s",
+        "A greeting card for you!": "Μια ευχετήρια κάρτα για σένα!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "Η %1$s%2$s%3$s σου έστειλε μια προσωπική ευχετήρια κάρτα μέσω της CloudCard.",
+        "Open greeting card": "Άνοιγμα ευχετήριας κάρτας",
+        "Greeting card": "Κάρτα χαιρετισμού",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Αυτή η ευχετήρια κάρτα στάλθηκε από την %1$s%2$s%3$s μέσω της CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Δεν εμφανίζεται η εικόνα; %1$s%2$s%3$s Άνοιγμα κάρτας στον browser%4$s"
+    },
+    "pluralForm": "nplurals=2; plural=n != 1;"
+}

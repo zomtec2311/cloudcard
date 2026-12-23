@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "Anda menerima kartu ucapan dari %1$s",
+        "A greeting card for you!": "Sebuah kartu ucapan untukmu!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s mengirimkanmu kartu ucapan pribadi melalui CloudCard.",
+        "Open greeting card": "Buka kartu ucapan",
+        "Greeting card": "Kartu penyambut",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Kartu ucapan ini dikirim dari %1$s%2$s%3$s melalui CloudCard.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Apakah gambar tidak ditampilkan? %1$s%2$s%3$s Buka kartu dalam browser%4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

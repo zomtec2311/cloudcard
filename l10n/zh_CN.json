@@ -1,0 +1,13 @@
+{
+    "translations": {
+        "CloudCard": "CloudCard",
+        "You received a greeting card from %1$s": "你收到了%1$s的贺卡",
+        "A greeting card for you!": "送给你的贺卡!",
+        "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s通过CloudCard发给你个人贺卡.",
+        "Open greeting card": "打开贺卡",
+        "Greeting card": "贺卡",
+        "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "此贺卡由%1$s%2$s%3$s通过CloudCard发送.",
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "图像没有显示吗 ? %1$s%2$s%3$s 浏览器中的开卡%4$s"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}
