@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2
+
+### Fixed
+- Text color in public card template
+
+### Added
+- **l10n**: added translation files
+
 ## 1.0.1
 
 ### Fixed
