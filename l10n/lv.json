@@ -7,7 +7,13 @@
         "Open greeting card": "Atvērt apsveikuma kartīti",
         "Greeting card": "Apsveikuma kartīte",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Šī apsveikuma kartīte tika nosūtīta no %1$s%2$s%3$s caur CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Vai attēls nav redzams? %1$s%2$s%3$s Atvērt karti pārlūkā%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Vai attēls nav redzams? %1$s%2$s%3$s Atvērt karti pārlūkā%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Iesniegtās apsveikuma kartītes tiek turētas {days} dienas. Tad tie tiks dzēsti.",
+        "Card management": "Kartes pārvaldība",
+        "Retention days of the sent cards": "Nosūtīto karšu saglabāšanas dienas",
+        "Retention days": "Saglabāšanas dienas"
     },
     "pluralForm": "nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);"
 }

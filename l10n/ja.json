@@ -7,7 +7,13 @@
         "Open greeting card": "挨拶状を開く",
         "Greeting card": "ご挨拶カード",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "この挨拶状はクラウドカードで%1$s%2$s%3$sから送られました.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "画像は表示されませんか? ブラウザで%1$s%2$s%3$sオープンカード%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "画像は表示されませんか? ブラウザで%1$s%2$s%3$sオープンカード%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "送信されたグリーティングカードは{days}日間保存されます。 削除されます.",
+        "Card management": "カード管理",
+        "Retention days of the sent cards": "送信されたカードの保持日",
+        "Retention days": "保持日"
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

@@ -27,7 +27,7 @@ return [
     'routes' => [
         ['name' => 'page#index', 'url' => '/', 'verb' => 'GET'],
         ['name' => 'admin#getSettings', 'url' => '/api/admin/settings', 'verb' => 'GET'],
-        ['name' => 'admin#saveSettings', 'url' => '/api/admin/settings', 'verb' => 'PUT'],
+        ['name' => 'admin#saveSettings', 'url' => '/api/admin/settings/{retentionDays}', 'verb' => 'PUT'],
         ['name' => 'admin#listTemplates', 'url' => '/api/admin/templates', 'verb' => 'GET'],
         ['name' => 'admin#uploadTemplate', 'url' => '/api/admin/templates', 'verb' => 'POST'],
         ['name' => 'admin#deleteTemplate', 'url' => '/api/admin/templates/{filename}', 'verb' => 'DELETE'],

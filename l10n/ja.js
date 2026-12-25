@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "アップロードが失敗しました.",
     "Template deleted.": "テンプレート削除.",
     "The motive could not be deleted.": "動機は削除できませんでした.",
-    "Managing motives": "動機の管理"
+    "Managing motives": "動機の管理",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "送信されたグリーティングカードは{days}日間保存されます。 削除されます.",
+    "Card management": "カード管理",
+    "Retention days of the sent cards": "送信されたカードの保持日",
+    "Retention days": "保持日"
 },
 "nplurals=2; plural=(n != 1);");

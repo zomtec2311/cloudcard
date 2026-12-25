@@ -7,7 +7,13 @@
         "Open greeting card": "Qeydiyyat kartı",
         "Greeting card": "Kartviziya",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "CloudCard vasitəsilə %1$s%2$s%3$s-dən xüsusiyyət kartı göndərildi.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Image göstərilmədi? %1$s%2$s%3$s Open card in browser%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Image göstərilmədi? %1$s%2$s%3$s Open card in browser%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "{days} gün əlavə pulsuz saxla Sonra onlar silinmək olacaq.",
+        "Card management": "Kart idarəetmə",
+        "Retention days of the sent cards": "Göndərilmiş kartların retention günləri",
+        "Retention days": "İdman günü"
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

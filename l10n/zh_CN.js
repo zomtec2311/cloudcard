@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "上传失败 .",
     "Template deleted.": "模板已删除 .",
     "The motive could not be deleted.": "动机无法删除.",
-    "Managing motives": "管理动机"
+    "Managing motives": "管理动机",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "提交的贺卡保存{days}天。 然后,它们将被删除.",
+    "Card management": "卡片管理",
+    "Retention days of the sent cards": "寄出卡的留存日",
+    "Retention days": "保留日"
 },
 "nplurals=2; plural=(n != 1);");

@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "A feltöltés nem sikerült.",
     "Template deleted.": "Sorszám törölve.",
     "The motive could not be deleted.": "Az indítékot nem lehetett törölni.",
-    "Managing motives": "Az indítékok kezelése"
+    "Managing motives": "Az indítékok kezelése",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "A benyújtott üdvözlőlapokat {days} napig őrzik. Akkor töröljük őket.",
+    "Card management": "Kártyakezelés",
+    "Retention days of the sent cards": "A küldött kártyák megtartási napjai",
+    "Retention days": "Tartási napok"
 },
 "nplurals=2; plural=(n != 1);");

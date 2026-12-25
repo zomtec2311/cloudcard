@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Nusiųsti nepavyko.",
     "Template deleted.": "Šablonas išbraukiamas.",
     "The motive could not be deleted.": "Motyvas negali būti pašalintas.",
-    "Managing motives": "Motyvai"
+    "Managing motives": "Motyvai",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Pateiktos sveikinimo kortelės saugomos {days} dienų. Tada jie bus ištrinti.",
+    "Card management": "Kortelių tvarkymas",
+    "Retention days of the sent cards": "Atsiųstų kortelių saugojimo dienos",
+    "Retention days": "Sandėliavimo dienos"
 },
 "nplurals=2; plural=(n != 1);");

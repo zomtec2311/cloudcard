@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "การอัปโหลดล้มเหลว.",
     "Template deleted.": "ลบแม่แบบ.",
     "The motive could not be deleted.": "แรงจูงใจไม่สามารถลบได้.",
-    "Managing motives": "แรงจูงใจในการจัดการ"
+    "Managing motives": "แรงจูงใจในการจัดการ",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "เก็บ บัตร ทักทาย ไว้ {days} วัน. จากนั้นพวกเขาจะถูกลบ.",
+    "Card management": "การจัดการการ์ด",
+    "Retention days of the sent cards": "วันของการส่ง",
+    "Retention days": "เกิดขึ้นอีกวัน"
 },
 "nplurals=2; plural=(n != 1);");

@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Neizdevās ielādēt.",
     "Template deleted.": "Sagatave dzēsta.",
     "The motive could not be deleted.": "Nevar izdzēst motīvu.",
-    "Managing motives": "Vadot motīvus"
+    "Managing motives": "Vadot motīvus",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Iesniegtās apsveikuma kartītes tiek turētas {days} dienas. Tad tie tiks dzēsti.",
+    "Card management": "Kartes pārvaldība",
+    "Retention days of the sent cards": "Nosūtīto karšu saglabāšanas dienas",
+    "Retention days": "Saglabāšanas dienas"
 },
 "nplurals=2; plural=(n != 1);");

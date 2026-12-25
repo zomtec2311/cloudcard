@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Igotzeak huts egin du.",
     "Template deleted.": "Txantiloia ezabatuta.",
     "The motive could not be deleted.": "Ezin izan da motiboa ezabatu.",
-    "Managing motives": "Arrazoiak kudeatzea"
+    "Managing motives": "Arrazoiak kudeatzea",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Agur-txartelak {days} egunez gordetzen dira. Orduan ezabatu egingo dira.",
+    "Card management": "Txartelaren kudeaketa",
+    "Retention days of the sent cards": "Bidalitako karten atxikitze-egunak",
+    "Retention days": "Atxilotze-egunak"
 },
 "nplurals=2; plural=(n != 1);");

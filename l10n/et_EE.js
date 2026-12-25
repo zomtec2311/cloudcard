@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Üleslaadimine nurjus.",
     "Template deleted.": "Mall kustutatud.",
     "The motive could not be deleted.": "Motiivi ei saanud kustutada.",
-    "Managing motives": "Motiivide haldamine"
+    "Managing motives": "Motiivide haldamine",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Esitatud tervituskaarte säilitatakse {days} päeva. Siis need kustutatakse.",
+    "Card management": "Kaardihaldus",
+    "Retention days of the sent cards": "Saadetud kaartide säilituspäevad",
+    "Retention days": "Säilitamispäevad"
 },
 "nplurals=2; plural=(n != 1);");

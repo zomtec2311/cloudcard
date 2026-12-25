@@ -7,7 +7,13 @@
         "Open greeting card": "Ouvrir la carte de vœux",
         "Greeting card": "Carte de voeux",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Cette carte de vœux a été envoyée depuis %1$s%2$s%3$s via CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "L'image n'est-elle pas affichée? %1$s%2$s%3$s Ouvrir la carte dans le navigateur%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "L'image n'est-elle pas affichée? %1$s%2$s%3$s Ouvrir la carte dans le navigateur%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Les cartes de vœux soumises sont conservées pendant {days} jours. Puis ils seront supprimés.",
+        "Card management": "Gestion des cartes",
+        "Retention days of the sent cards": "Jours de conservation des cartes envoyées",
+        "Retention days": "Jours de rétention"
     },
     "pluralForm": "nplurals=2; plural=(n != 1);"
 }

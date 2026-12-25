@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Qeydiyyatdan keçin.",
     "Template deleted.": "Şablon silindi.",
     "The motive could not be deleted.": "Səhifə silinmədi.",
-    "Managing motives": "Mühasibatlar"
+    "Managing motives": "Mühasibatlar",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "{days} gün əlavə pulsuz saxla Sonra onlar silinmək olacaq.",
+    "Card management": "Kart idarəetmə",
+    "Retention days of the sent cards": "Göndərilmiş kartların retention günləri",
+    "Retention days": "İdman günü"
 },
 "nplurals=2; plural=(n != 1);");

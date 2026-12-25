@@ -72,7 +72,7 @@ class MailService {
             $imageSrc = is_string($cid) && $cid !== '' ? $cid : ('cid:' . $file->getName());
 
             $htmlBody = $this->buildFullHtmlCard($senderName, $card->getMessage(), $imageSrc, $cardUrl);
-            $plainBody = $this->l->t('Hello!\n\n%1$s has sent you a greeting card:\n\n%2$s\n\nView in the browser: %3$s', [$senderName, $card->getMessage(), $cardUrl]);
+            $plainBody = $this->l->t('Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s', [$senderName, $card->getMessage(), $cardUrl]);
             //
         } else {
             $htmlBody = $this->buildLinkHtmlMail($senderName, $cardUrl);
@@ -83,7 +83,7 @@ class MailService {
                 $cardUrl
             );
             */
-            $plainBody = $this->l->t('Hello!\n\n%1$s sent you a personal greeting card. Open here: %2$s', [$senderName, $cardUrl]);
+            $plainBody = $this->l->t('Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s', [$senderName, $cardUrl]);
 
         }
 

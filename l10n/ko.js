@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "업로드 실패.",
     "Template deleted.": "템플릿 삭제.",
     "The motive could not be deleted.": "동기는 삭제 될 수 없습니다.",
-    "Managing motives": "동기 부여"
+    "Managing motives": "동기 부여",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "제출 된 인사 카드는 {days} 일 동안 보관됩니다. 그들은 삭제됩니다.",
+    "Card management": "카드 관리",
+    "Retention days of the sent cards": "전송 된 카드의 보존 일",
+    "Retention days": "보유 일"
 },
 "nplurals=2; plural=(n != 1);");

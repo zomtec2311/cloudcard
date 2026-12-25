@@ -7,7 +7,13 @@
         "Open greeting card": "بطاقة الترحيب المفتوحة",
         "Greeting card": "بطاقة التحية",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "هذه البطاقة تم إرسالها من (سي زي دي) عبر (كلاود كارد).",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "هل الصورة لا تظهر؟ %1$s%2$s%3$s Open card in browser%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "هل الصورة لا تظهر؟ %1$s%2$s%3$s Open card in browser%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "وتحتفظ بطاقات المعايدة المقدمة لمدة {days} يوما. ثم سيتم حذفها.",
+        "Card management": "إدارة البطاقات",
+        "Retention days of the sent cards": "أيام الاحتفاظ بالبطاقات المرسلة",
+        "Retention days": "أيام الاستبقاء"
     },
     "pluralForm": "nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));"
 }

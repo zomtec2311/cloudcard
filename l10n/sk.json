@@ -7,7 +7,13 @@
         "Open greeting card": "Otvorená pozdravná karta",
         "Greeting card": "Zdravím",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Táto pozdravová karta bola odoslaná z %1$s%2$s%3$s cez CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Nie je zobrazený obrázok? %1$s%2$s%3$s Otvoriť kartu v prehliadači%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Nie je zobrazený obrázok? %1$s%2$s%3$s Otvoriť kartu v prehliadači%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Predložené pozdravové karty sú uchovávané {days} dní. Potom budú vymazané.",
+        "Card management": "Správa kariet",
+        "Retention days of the sent cards": "Dni uchovávania odoslaných kariet",
+        "Retention days": "Dni uchovávania"
     },
     "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);"
 }

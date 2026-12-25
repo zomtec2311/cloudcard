@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Il carico e' fallito.",
     "Template deleted.": "Modello cancellato.",
     "The motive could not be deleted.": "Il movente non poteva essere cancellato.",
-    "Managing motives": "Gestione dei motivi"
+    "Managing motives": "Gestione dei motivi",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Le cartoline di saluto sono conservate per {days} giorni. Poi verranno eliminati.",
+    "Card management": "Gestione della carta",
+    "Retention days of the sent cards": "Giorni di detenzione delle carte inviate",
+    "Retention days": "Giorni di detenzione"
 },
 "nplurals=2; plural=(n != 1);");

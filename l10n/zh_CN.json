@@ -7,7 +7,13 @@
         "Open greeting card": "打开贺卡",
         "Greeting card": "贺卡",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "此贺卡由%1$s%2$s%3$s通过CloudCard发送.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "图像没有显示吗 ? %1$s%2$s%3$s 浏览器中的开卡%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "图像没有显示吗 ? %1$s%2$s%3$s 浏览器中的开卡%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "提交的贺卡保存{days}天。 然后它们将被删除.",
+        "Card management": "卡片管理",
+        "Retention days of the sent cards": "寄出卡的留存日",
+        "Retention days": "保留日"
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

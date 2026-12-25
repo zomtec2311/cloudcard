@@ -7,7 +7,13 @@
         "Open greeting card": "Avoin tervehdyskortti",
         "Greeting card": "Tervehdyskortti",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Tämä tervehdyskortti lähetettiin %1$s%2$s%3$s: ltä CloudCardin kautta.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Eikö kuvaa näytetä? %1$s%2$s%3$s Avaa kortti selaimessa%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Eikö kuvaa näytetä? %1$s%2$s%3$s Avaa kortti selaimessa%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Lähetetyt tervehdyskortit säilytetään {days} päivää. Sitten ne poistetaan.",
+        "Card management": "Korttien hallinta",
+        "Retention days of the sent cards": "Lähetettyjen korttien säilytyspäivät",
+        "Retention days": "Säilyttämispäivät"
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

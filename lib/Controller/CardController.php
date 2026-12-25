@@ -42,6 +42,7 @@ use OCP\Files\File;
 use OCP\Files\IRootFolder;
 use OCP\IRequest;
 use OCP\Security\ISecureRandom;
+use OCP\IAppConfig;
 
 class CardController extends Controller {
     private const ALLOWED_MIMES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
@@ -54,7 +55,8 @@ class CardController extends Controller {
         private ImageService $imageService,
         private CardMapper $cardMapper,
         private MailService $mailService,
-        private ISecureRandom $random
+        private ISecureRandom $random,
+        private IAppConfig $config,
     ) {
         parent::__construct($appName, $request);
     }
@@ -147,8 +149,8 @@ class CardController extends Controller {
                 return new DataResponse(['error' => 'No valid motive selected'], Http::STATUS_BAD_REQUEST);
             }
 
-            //$retentionDays = max(0, (int)$this->config->getValueString('cloudcard', 'retention_days', '30'));
-            $retentionDays = max(0, 30);
+            $retentionDays = max(0, (int)$this->config->getValueString('cloudcard', 'retention_days', '30'));
+            //$retentionDays = max(0, 30);
             $now = time();
 
             $card = new Card();

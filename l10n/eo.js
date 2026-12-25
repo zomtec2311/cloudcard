@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Ĝis nun malsukcesis.",
     "Template deleted.": "* [[13]].",
     "The motive could not be deleted.": "La motivo ne povus esti forigita.",
-    "Managing motives": "Administraj motivoj"
+    "Managing motives": "Administraj motivoj",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Submititaj salutkartoj estas konservitaj dum {days} tagoj. Tiam ili estos forigitaj.",
+    "Card management": "Karta administrado",
+    "Retention days of the sent cards": "Retenaj tagoj de la senditaj kartoj",
+    "Retention days": "Retenaj tagoj"
 },
 "nplurals=2; plural=(n != 1);");

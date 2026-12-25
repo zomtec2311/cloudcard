@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Opplasting mislyktes.",
     "Template deleted.": "Mal slettet.",
     "The motive could not be deleted.": "Motivet kan ikke slettes.",
-    "Managing motives": "Håndtering av motiver"
+    "Managing motives": "Håndtering av motiver",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Sendte hilsenkort holdes i {days} dager. Da blir de slettet.",
+    "Card management": "Korthåndtering",
+    "Retention days of the sent cards": "Oppholdsdager av de sendte kortene",
+    "Retention days": "Oppholdsdager"
 },
 "nplurals=2; plural=(n != 1);");

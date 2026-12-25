@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "آپلود شکست خورده.",
     "Template deleted.": "قالب حذف شده.",
     "The motive could not be deleted.": "این انگیزه را نمی توان حذف کرد.",
-    "Managing motives": "مدیریت انگیزه ها"
+    "Managing motives": "مدیریت انگیزه ها",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "کارت های تبریک ارسال شده به مدت {days} روز نگهداری می شوند. سپس حذف خواهند شد.",
+    "Card management": "مدیریت کارت",
+    "Retention days of the sent cards": "روزهای بازگشتی کارت های ارسالی",
+    "Retention days": "روزهای پایانی"
 },
 "nplurals=2; plural=(n != 1);");

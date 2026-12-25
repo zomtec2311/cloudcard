@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Uploaden mislukt.",
     "Template deleted.": "Sjabloon verwijderd.",
     "The motive could not be deleted.": "Het motief kon niet worden verwijderd.",
-    "Managing motives": "Motieven beheren"
+    "Managing motives": "Motieven beheren",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Ingediende wenskaarten worden {days} dagen bewaard. Dan worden ze verwijderd.",
+    "Card management": "Kaartbeheer",
+    "Retention days of the sent cards": "Bewaardagen van de verzonden kaarten",
+    "Retention days": "Bewaardagen"
 },
 "nplurals=2; plural=(n != 1);");

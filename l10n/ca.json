@@ -7,7 +7,13 @@
         "Open greeting card": "Obre la targeta de salutació",
         "Greeting card": "Targeta de salutació",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Aquesta targeta de salutació va ser enviada de %1$s%2$s%3$s via CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "La imatge no és mostrada? %1$s%2$s%3$s Obre la targeta al navegador %4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "La imatge no és mostrada? %1$s%2$s%3$s Obre la targeta al navegador %4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Les targetes de salutació s'han mantingut durant {days} dies. Llavors seran esborrats.",
+        "Card management": "Gestió de targetes",
+        "Retention days of the sent cards": "Darrers dies de les cartes enviades",
+        "Retention days": "Darrers dies"
     },
     "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == 0) ? 1 : 2);"
 }

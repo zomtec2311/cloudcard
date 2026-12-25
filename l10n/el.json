@@ -7,7 +7,13 @@
         "Open greeting card": "Άνοιγμα ευχετήριας κάρτας",
         "Greeting card": "Κάρτα χαιρετισμού",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Αυτή η ευχετήρια κάρτα στάλθηκε από την %1$s%2$s%3$s μέσω της CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Δεν εμφανίζεται η εικόνα; %1$s%2$s%3$s Άνοιγμα κάρτας στον browser%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Δεν εμφανίζεται η εικόνα; %1$s%2$s%3$s Άνοιγμα κάρτας στον browser%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Οι υποβαλλόμενες ευχετήριες κάρτες φυλάσσονται για {days} ημέρες. Τότε θα διαγραφούν.",
+        "Card management": "Διαχείριση καρτών",
+        "Retention days of the sent cards": "Ημερομηνίες κράτησης των αποσταλμένων καρτών",
+        "Retention days": "Ημερίδες κράτησης"
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

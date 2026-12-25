@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Lähetys epäonnistui.",
     "Template deleted.": "Malli poistettu.",
     "The motive could not be deleted.": "Motiivia ei voitu poistaa.",
-    "Managing motives": "Motiivien hallinta"
+    "Managing motives": "Motiivien hallinta",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Lähetetyt tervehdyskortit säilytetään {days} päivää. Sitten ne poistetaan.",
+    "Card management": "Korttien hallinta",
+    "Retention days of the sent cards": "Lähetettyjen korttien säilytyspäivät",
+    "Retention days": "Säilyttämispäivät"
 },
 "nplurals=2; plural=(n != 1);");

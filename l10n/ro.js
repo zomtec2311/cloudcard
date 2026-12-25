@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Încărcare eșuată.",
     "Template deleted.": "Șablon șters.",
     "The motive could not be deleted.": "Motivul nu a putut fi şters.",
-    "Managing motives": "Gestionarea motivelor"
+    "Managing motives": "Gestionarea motivelor",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Felicitările depuse sunt păstrate timp de {days} de zile. Atunci vor fi şterşi.",
+    "Card management": "Gestionarea cardurilor",
+    "Retention days of the sent cards": "Zilele de păstrare a cardurilor trimise",
+    "Retention days": "Zile de păstrare"
 },
 "nplurals=2; plural=(n != 1);");

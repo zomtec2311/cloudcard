@@ -7,7 +7,13 @@
         "Open greeting card": "본문 바로가기",
         "Greeting card": "인사말 카드",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "이 인사말 카드는 CloudCard를 통해 %1$s%2$s%3$s에서 보내졌습니다.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "이미지가 표시되지 않습니까? %1$s%2$s%3$s 오픈 카드 browser%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "이미지가 표시되지 않습니까? %1$s%2$s%3$s 오픈 카드 browser%4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "제출 된 인사 카드는 {days} 일 동안 보관됩니다. 그들은 삭제됩니다.",
+        "Card management": "카드 관리",
+        "Retention days of the sent cards": "전송 된 카드의 보존 일",
+        "Retention days": "보유 일"
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

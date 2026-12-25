@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Nahrávání selhalo.",
     "Template deleted.": "Šablona vymazána.",
     "The motive could not be deleted.": "Motiv nemohl být smazán.",
-    "Managing motives": "Správa motivů"
+    "Managing motives": "Správa motivů",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Přijaté pohlednice jsou uchovávány po dobu {days} dnů. Pak budou vymazány.",
+    "Card management": "Správa karty",
+    "Retention days of the sent cards": "Dny uchovávání zaslaných karet",
+    "Retention days": "Dny pobytu"
 },
 "nplurals=2; plural=(n != 1);");

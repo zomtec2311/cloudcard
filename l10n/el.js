@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Η αποστολή απέτυχε.",
     "Template deleted.": "Το πρότυπο διαγράφηκε.",
     "The motive could not be deleted.": "Το κίνητρο δεν μπορούσε να διαγραφεί.",
-    "Managing motives": "Διαχείριση κινήτρων"
+    "Managing motives": "Διαχείριση κινήτρων",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Οι υποβαλλόμενες ευχετήριες κάρτες φυλάσσονται για {days} ημέρες. Τότε θα διαγραφούν.",
+    "Card management": "Διαχείριση καρτών",
+    "Retention days of the sent cards": "Ημερομηνίες κράτησης των αποσταλμένων καρτών",
+    "Retention days": "Ημερίδες κράτησης"
 },
 "nplurals=2; plural=(n != 1);");

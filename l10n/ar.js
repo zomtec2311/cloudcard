@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "لقد فشلت الحمولة.",
     "Template deleted.": "حُذف النموذج.",
     "The motive could not be deleted.": "ولا يمكن حذف الدافع.",
-    "Managing motives": "إدارة الدوافع"
+    "Managing motives": "إدارة الدوافع",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "وتحتفظ بطاقات المعايدة المقدمة لمدة {days} يوما. ثم سيتم حذفها.",
+    "Card management": "إدارة البطاقات",
+    "Retention days of the sent cards": "أيام الاحتفاظ بالبطاقات المرسلة",
+    "Retention days": "أيام الاستبقاء"
 },
 "nplurals=2; plural=(n != 1);");

@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "ההעלאה נכשלה.",
     "Template deleted.": "תבנית נמחקה.",
     "The motive could not be deleted.": "המניע לא יכול להימחק.",
-    "Managing motives": "ניהול מניעים"
+    "Managing motives": "ניהול מניעים",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "כרטיסי ברכה מוגשים למשך {days} ימים. ואז הם יימחקו.",
+    "Card management": "ניהול כרטיסים",
+    "Retention days of the sent cards": "ימי החזרה של הקלפים",
+    "Retention days": "ימים חוזרים"
 },
 "nplurals=2; plural=(n != 1);");

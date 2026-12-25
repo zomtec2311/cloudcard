@@ -7,7 +7,13 @@
         "Open greeting card": "Открытая поздравительная открытка",
         "Greeting card": "Поздравительная открытка",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Поздравительная открытка была отправлена из %1$s%2$s%3$s через CloudCard.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Не отображается ли изображение? Открытая карта %1$s%2$s%3$s в браузере %4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Не отображается ли изображение? Открытая карта %1$s%2$s%3$s в браузере %4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Поздравительные открытки хранятся {days} дней. Затем они будут удалены.",
+        "Card management": "Управление картами",
+        "Retention days of the sent cards": "Дни хранения отправленных карт",
+        "Retention days": "Дни хранения"
     },
     "pluralForm": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
 }

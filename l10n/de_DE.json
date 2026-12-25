@@ -1,14 +1,19 @@
 {
     "translations": {
         "You received a greeting card from %1$s": "Du hast eine Grußkarte von %1$s erhalten",
-        "Hello!\n\n%1$s has sent you a greeting card:\n\n%2$s\n\nView in the browser: %3$s": "Hallo!\n\n%1$s hat dir eine Grußkarte geschickt:\n\n%2$s\n\nIm Browser ansehen: %3$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hallo!\n\n%1$s hat dir eine Grußkarte geschickt:\n\n%2$s\n\nIm Browser ansehen: %3$s",
         "Hello!\n\n%1$s sent you a personal greeting card. Open here: %2$s": "Hallo!\n\n%1$s hat dir eine persönliche Grußkarte geschickt.\n\nHier öffnen: %2$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hallo!\n\n%1$s hat dir eine persönliche Grußkarte geschickt.\n\nHier öffnen: %2$s",
         "A greeting card for you!": "Eine Grußkarte für dich!",
         "%1$s%2$s%3$s sent you a personal greeting card via CloudCard.": "%1$s%2$s%3$s hat dir eine persönliche Grußkarte über CloudCard gesendet.",
         "Open greeting card": "Grußkarte öffnen",
         "Greeting card": "Grußkarte",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "Diese Grußkarte wurde von %1$s%2$s%3$s über CloudCard verschickt.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Wird das Bild nicht angezeigt? %1$s%2$s%3$s Karte im Browser öffnen%4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "Wird das Bild nicht angezeigt? %1$s%2$s%3$s Karte im Browser öffnen%4$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Abgeschickte Grußkarten werden {days} Tage lang aufbewahrt. Danach werden sie gelöscht.",
+        "Card management": "Kartenverwaltung",
+        "Retention days of the sent cards": "Aufbewahrungstage der gesendeten Karten",
+        "Retention days": "Aufbewahrungstage"
     },
     "pluralForm": "nplurals=2; plural=(n != 1);"
 }

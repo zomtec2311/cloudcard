@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Uppladdning misslyckades.",
     "Template deleted.": "Mallen raderas.",
     "The motive could not be deleted.": "Motivet kunde inte raderas.",
-    "Managing motives": "Hantera motiv"
+    "Managing motives": "Hantera motiv",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Inlämda hälsningskort hålls i {days} dagar. Då kommer de att raderas.",
+    "Card management": "Korthantering",
+    "Retention days of the sent cards": "Lagringsdagar för de skickade korten",
+    "Retention days": "Lagringsdagar"
 },
 "nplurals=2; plural=(n != 1);");

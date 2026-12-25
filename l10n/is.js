@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Upload failed.",
     "Template deleted.": "Template deleted.",
     "The motive could not be deleted.": "The motive could not be deleted.",
-    "Managing motives": "Managing motives"
+    "Managing motives": "Managing motives",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Submitted greeting cards are kept for {days} days. Then they will be deleted.",
+    "Card management": "Card management",
+    "Retention days of the sent cards": "Retention days of the sent cards",
+    "Retention days": "Retention days"
 },
 "nplurals=2; plural=(n != 1);");

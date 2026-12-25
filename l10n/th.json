@@ -7,7 +7,13 @@
         "Open greeting card": "เปิดการ์ดอวยพร",
         "Greeting card": "บัตรอวยพร",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "บัตรอวยพรนี้ถูกส่งมาจาก %1$s%2$s%3$s ผ่านคลาวด์การ์ด.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ไม่แสดงภาพหรือไม่? นามบัตร %1$s%2$s%3$s ในเบราว์เซอร์ %4$s"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ไม่แสดงภาพหรือไม่? นามบัตร %1$s%2$s%3$s ในเบราว์เซอร์ %4$s",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "เก็บ บัตร ทักทาย ไว้ {days} วัน. จากนั้นพวกเขาจะถูกลบ.",
+        "Card management": "การจัดการการ์ด",
+        "Retention days of the sent cards": "วันของการส่ง",
+        "Retention days": "เกิดขึ้นอีกวัน"
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

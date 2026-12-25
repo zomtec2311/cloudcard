@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Качването е неуспешно.",
     "Template deleted.": "Шаблонът е изтрит.",
     "The motive could not be deleted.": "Мотивът не може да бъде изтрит.",
-    "Managing motives": "Управление на мотивите"
+    "Managing motives": "Управление на мотивите",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Представени поздравителни картички се съхраняват в продължение на {days} дни. Тогава ще бъдат изтрити.",
+    "Card management": "Управление на карти",
+    "Retention days of the sent cards": "Дни на задържане на изпратените карти",
+    "Retention days": "Дни на задържане"
 },
 "nplurals=2; plural=(n != 1);");

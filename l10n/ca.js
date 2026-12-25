@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "La pujada ha fallat.",
     "Template deleted.": "S' ha esborrat la plantilla. Error message.",
     "The motive could not be deleted.": "No s' ha pogut esborrar el motiu.",
-    "Managing motives": "Gestionar els motius"
+    "Managing motives": "Gestionar els motius",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Les targetes de salutació s'han mantingut durant {days} dies. Llavors seran esborrats.",
+    "Card management": "Gestió de targetes",
+    "Retention days of the sent cards": "Darrers dies de les cartes enviades",
+    "Retention days": "Darrers dies"
 },
 "nplurals=2; plural=(n != 1);");

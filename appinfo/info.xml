@@ -5,13 +5,14 @@
     <name>CloudCard</name>
     <summary>Send digital greeting cards from your Nextcloud</summary>
     <description><![CDATA[Create and send personalized greeting cards using admin-provided templates or your own photos via link or HTML email.]]></description>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <licence>agpl</licence>
     <author mail="wtoedt@gmail.com" homepage="https://github.com/zomtec2311/logcleaner">Wolfgang Tödt</author>
     <namespace>CloudCard</namespace>
     <category>multimedia</category>
     <category>social</category>
     <category>workflow</category>
+    <discussion>https://github.com/zomtec2311/cloudcard/discussions</discussion>
     <bugs>https://github.com/zomtec2311/cloudcard/issues</bugs>
     <screenshot small-thumbnail="https://raw.githubusercontent.com/zomtec2311/cloudcard/refs/heads/main/screenshots/cloudcardlogo.png">https://raw.githubusercontent.com/zomtec2311/cloudcard/refs/heads/main/screenshots/cloudcardlogo.png</screenshot>
 	<website>https://github.com/zomtec2311/cloudcard</website>

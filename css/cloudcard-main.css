@@ -6,6 +6,17 @@
     background-color: var(--color-main-background);
 }
 
+.hint {
+	font-size: 0.8em;
+	color: #666;
+	margin-top: 0px;
+	margin-bottom: 10px;
+	padding: 10px;
+	border-radius: 15px;
+	background-color: #FCF8E3;
+	width: max-content;
+}
+
 .cloudcard-container {
 	display: grid;
 	grid-template-columns: 1fr 380px;

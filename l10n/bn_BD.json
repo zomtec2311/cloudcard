@@ -7,7 +7,13 @@
         "Open greeting card": "কার্ড খোলো",
         "Greeting card": "নমস্কার কার্ড",
         "This greeting card was sent from %1$s%2$s%3$s via CloudCard.": "এই অভিবাদন কার্ড পাঠিয়েছে DURAD এর মাধ্যমে.",
-        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ছবিটি কি প্রদর্শিত হয়নি? XTAX Exple- র মধ্যে XTE খোলা কার্ড"
+        "Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s": "ছবিটি কি প্রদর্শিত হয়নি? XTAX Exple- র মধ্যে XTE খোলা কার্ড",
+        "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s": "Hello! \n\n%1$s sent you a personal greeting card. \n\n Open here: %2$s",
+        "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s": "Hello! \n\n%1$s has sent you a greeting card: \n\n%2$s\n\n View in the browser: %3$s",
+        "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "তাস বিতরণ করা কার্ড ৩০ দিনের জন্য রাখা হয়। তাহলে ওগুলো মুছে ফেলা হবে।.",
+        "Card management": "কার্ড পরিচালনা",
+        "Retention days of the sent cards": "পাঠানো কার্ডের দিন স্থগিত রাখা",
+        "Retention days": "স্থগিত রাখা দিন"
     },
     "pluralForm": "nplurals=2; plural=n > 1;"
 }

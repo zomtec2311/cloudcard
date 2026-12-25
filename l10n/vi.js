@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "Tải lên thất bại.",
     "Template deleted.": "Biểu mẫu đã xoá.",
     "The motive could not be deleted.": "Không thể xoá động cơ.",
-    "Managing motives": "Quản lý động cơ"
+    "Managing motives": "Quản lý động cơ",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Thẻ chào mừng được giữ trong {days} ngày. Rồi chúng sẽ bị xóa.",
+    "Card management": "Quản lý thẻ",
+    "Retention days of the sent cards": "Nhớ lại những ngày gởi thiệp",
+    "Retention days": "Những ngày nghỉ"
 },
 "nplurals=2; plural=(n != 1);");

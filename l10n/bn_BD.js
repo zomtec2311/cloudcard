@@ -40,6 +40,10 @@ OC.L10N.register(
     "Upload failed.": "আপলোড ব্যর্থ ।.",
     "Template deleted.": "& বদলাও.",
     "The motive could not be deleted.": "কর্মটি মুছে ফেলা যায়নি।.",
-    "Managing motives": "উদ্দেশ্য ব্যবস্থাপনা"
+    "Managing motives": "উদ্দেশ্য ব্যবস্থাপনা",
+    "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "জমা দেওয়া শুভেচ্ছা কার্ড {days} দিনের জন্য রাখা হয়। তারপর সেগুলো মুছে ফেলা হবে।",
+    "Card management": "কার্ড পরিচালনা",
+    "Retention days of the sent cards": "পাঠানো কার্ডের দিন স্থগিত রাখা",
+    "Retention days": "স্থগিত রাখা দিন"
 },
 "nplurals=2; plural=(n != 1);");
