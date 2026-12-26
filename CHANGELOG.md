@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+### Fixed
+- retention of greeting cards was not displayed
+
+### Added
+- Link to settings if user is administrator
+
 ## 1.0.3
 
 ### Changed

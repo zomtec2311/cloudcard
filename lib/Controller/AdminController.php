@@ -29,6 +29,7 @@ declare(strict_types=1);
 namespace OCA\CloudCard\Controller;
 
 use OCA\CloudCard\Service\ImageService;
+use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\DataResponse;
@@ -47,6 +48,7 @@ class AdminController extends Controller {
         parent::__construct($appName, $request);
     }
 
+    #[NoAdminRequired]
     public function getSettings(): DataResponse {
         return new DataResponse([
             'retentionDays' => (int)$this->config->getValueString('cloudcard', 'retention_days', '30'),
