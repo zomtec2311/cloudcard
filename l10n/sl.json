@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Poslane čestitke se hranijo {days} dni. Potem bodo izbrisani.",
         "Card management": "Upravljanje kartic",
         "Retention days of the sent cards": "Datumi hrambe poslanih kartic",
-        "Retention days": "Datum zadržanja"
+        "Retention days": "Datum zadržanja",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Ta voščilnica je na voljo do %1$s%2$s%3$s. Potem bo ta kartica izbrisana."
     },
     "pluralForm": "nplurals=4; plural=(n % 100 == 1) ? 0 : ((n % 100 == 2) ? 1 : ((n % 100 == 3 || n % 100 == 4) ? 2 : 3));"
 }

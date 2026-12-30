@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "کارت های تبریک ارسال شده به مدت {days} روز نگهداری می شوند. سپس حذف خواهند شد.",
         "Card management": "مدیریت کارت",
         "Retention days of the sent cards": "روزهای بازگشتی کارت های ارسالی",
-        "Retention days": "روزهای پایانی"
+        "Retention days": "روزهای پایانی",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "این کارت تبریک تا %1$s%2$s%3$s در دسترس است. سپس این کارت حذف خواهد شد."
     },
     "pluralForm": "nplurals=2; plural=n > 1;"
 }

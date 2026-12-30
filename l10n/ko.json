@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "제출 된 인사 카드는 {days} 일 동안 보관됩니다. 그들은 삭제됩니다.",
         "Card management": "카드 관리",
         "Retention days of the sent cards": "전송 된 카드의 보존 일",
-        "Retention days": "보유 일"
+        "Retention days": "보유 일",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "이 인사말 카드는 %1$s%2$s%3$s까지 가능합니다. 그런 다음이 카드가 삭제됩니다."
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

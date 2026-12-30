@@ -29,6 +29,9 @@ declare(strict_types=1);
 namespace OCA\CloudCard\Controller;
 
 use OCA\CloudCard\Service\ImageService;
+use OCA\CloudCard\Db\Category;
+use OCA\CloudCard\Db\CategoryMapper;
+use OCA\CloudCard\Db\TemplateCategoryMapper;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
@@ -36,6 +39,7 @@ use OCP\AppFramework\Http\DataResponse;
 use OCP\IAppConfig;
 use OCP\IConfig;
 use OCP\IRequest;
+use OCP\AppFramework\Db\DoesNotExistException;
 
 class AdminController extends Controller {
     public function __construct(
@@ -43,6 +47,8 @@ class AdminController extends Controller {
         IRequest $request,
         private IConfig $iconfig,
         private ImageService $imageService,
+        private CategoryMapper $categoryMapper,
+        private TemplateCategoryMapper $templateCategoryMapper,
         private IAppConfig $config
     ) {
         parent::__construct($appName, $request);
@@ -70,7 +76,15 @@ class AdminController extends Controller {
     }
 
     public function listTemplates(): DataResponse {
-        return new DataResponse($this->imageService->listTemplates());
+        $map = $this->templateCategoryMapper->getMap();
+        $items = array_map(
+            static fn(string $filename) => [
+                'filename' => $filename,
+                'categoryId' => $map[$filename] ?? null,
+            ],
+            $this->imageService->listTemplates()
+        );
+        return new DataResponse($items);
     }
 
     public function uploadTemplate(): DataResponse {
@@ -112,5 +126,86 @@ class AdminController extends Controller {
         } catch (\Throwable $e) {
             return new DataResponse(['error' => $e->getMessage()], Http::STATUS_NOT_FOUND);
         }
+    }
+
+    public function listCategories(): DataResponse {
+        return new DataResponse($this->serializeCategories());
+    }
+
+    public function createCategory(string $name, int $sortOrder = 0): DataResponse {
+        $cleanName = trim($name);
+        if ($cleanName === '') {
+            return new DataResponse(['error' => 'Kategoriename darf nicht leer sein'], Http::STATUS_BAD_REQUEST);
+        }
+
+        $category = new Category();
+        $category->setName($cleanName);
+        $category->setSortOrder($sortOrder);
+        $this->categoryMapper->insert($category);
+
+        return new DataResponse([
+            'category' => [
+                'id' => $category->getId(),
+                'name' => $category->getName(),
+                'sortOrder' => $category->getSortOrder(),
+            ],
+            'categories' => $this->serializeCategories(),
+        ], Http::STATUS_CREATED);
+    }
+
+    public function deleteCategory(int $id): DataResponse {
+        try {
+            $this->categoryMapper->findById($id);
+        } catch (DoesNotExistException) {
+            return new DataResponse(['error' => 'Kategorie nicht gefunden'], Http::STATUS_NOT_FOUND);
+        }
+
+        $this->templateCategoryMapper->deleteByCategoryId($id);
+        $this->categoryMapper->deleteById($id);
+
+        return new DataResponse([
+            'status' => 'deleted',
+            'categories' => $this->serializeCategories(),
+        ]);
+    }
+
+    public function assignTemplateCategory(string $filename, ?int $categoryId = null): DataResponse {
+        $safeName = basename($filename);
+        if ($safeName === '' || $safeName !== $filename) {
+            return new DataResponse(['error' => 'Ungültiger Dateiname'], Http::STATUS_BAD_REQUEST);
+        }
+
+        $this->templateCategoryMapper->setCategoryForFilename($safeName, $categoryId);
+        return new DataResponse([
+            'filename' => $safeName,
+            'categoryId' => $categoryId,
+        ]);
+    }
+
+    private function serializeCategories(): array {
+        return array_map(
+            static fn(Category $cat) => [
+                'id' => $cat->getId(),
+                'name' => $cat->getName(),
+                'sortOrder' => $cat->getSortOrder(),
+            ],
+            $this->categoryMapper->findAllOrdered()
+        );
+    }
+
+    /**
+    * @param int[] $orderedIds
+    */
+    public function reorderCategories(array $orderedIds): DataResponse {
+        if (empty($orderedIds)) {
+            return new DataResponse(['error' => 'Keine IDs übergeben'], Http::STATUS_BAD_REQUEST);
+        }
+
+        $this->categoryMapper->updateOrder($orderedIds);
+
+        return new DataResponse([
+            'status' => 'reordered',
+            'categories' => $this->serializeCategories(),
+        ]);
     }
 }

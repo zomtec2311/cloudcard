@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Οι υποβαλλόμενες ευχετήριες κάρτες φυλάσσονται για {days} ημέρες. Τότε θα διαγραφούν.",
         "Card management": "Διαχείριση καρτών",
         "Retention days of the sent cards": "Ημερομηνίες κράτησης των αποσταλμένων καρτών",
-        "Retention days": "Ημερίδες κράτησης"
+        "Retention days": "Ημερίδες κράτησης",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Αυτή η ευχετήρια κάρτα είναι διαθέσιμη μέχρι το %1$s%2$s%3$s. Τότε αυτή η κάρτα θα διαγραφεί."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

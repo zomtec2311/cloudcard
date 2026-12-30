@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Le cartoline di saluto sono conservate per {days} giorni. Poi verranno eliminati.",
         "Card management": "Gestione della carta",
         "Retention days of the sent cards": "Giorni di detenzione delle carte inviate",
-        "Retention days": "Giorni di detenzione"
+        "Retention days": "Giorni di detenzione",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Questo biglietto di auguri è disponibile fino a %1$s%2$s%3$s. Quindi questa carta verrà cancellata."
     },
     "pluralForm": "nplurals=2; plural=(n != 1);"
 }

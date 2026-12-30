@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Представени поздравителни картички се съхраняват в продължение на {days} дни. Тогава ще бъдат изтрити.",
         "Card management": "Управление на карти",
         "Retention days of the sent cards": "Дни на задържане на изпратените карти",
-        "Retention days": "Дни на задържане"
+        "Retention days": "Дни на задържане",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Тази поздравителна картичка е достъпна до %1$s%2$s%3$s. Тогава тази карта ще бъде изтрита."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

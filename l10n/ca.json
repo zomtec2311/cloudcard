@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Les targetes de salutació s'han mantingut durant {days} dies. Llavors seran esborrats.",
         "Card management": "Gestió de targetes",
         "Retention days of the sent cards": "Darrers dies de les cartes enviades",
-        "Retention days": "Darrers dies"
+        "Retention days": "Darrers dies",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Aquesta carta de salutació està disponible fins %1$s%2$s%3$s. Llavors s' esborrarà aquesta carta."
     },
     "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == 0) ? 1 : 2);"
 }

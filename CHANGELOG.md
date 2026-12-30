@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5
+
+### Added
+- Hint on the retention time of the greeting card in an email
+- **l10n**: added translation phrases
+- Settings: categories for greeting cards can be created
+
 ## 1.0.4
 
 ### Fixed

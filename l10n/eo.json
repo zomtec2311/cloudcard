@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Submititaj salutkartoj estas konservitaj dum {days} tagoj. Tiam ili estos forigitaj.",
         "Card management": "Karta administrado",
         "Retention days of the sent cards": "Retenaj tagoj de la senditaj kartoj",
-        "Retention days": "Retenaj tagoj"
+        "Retention days": "Retenaj tagoj",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Tiu salutkarto estas havebla ĝis %1$s%2$s%3$s. Ĉi tiu karto estos forigita."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

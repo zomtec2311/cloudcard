@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Kartu ucapan yang diberikan disimpan selama {days} hari. Kemudian mereka akan dihapus.",
         "Card management": "Manajemen kartu",
         "Retention days of the sent cards": "Retention days of the sent cards",
-        "Retention days": "Retention days"
+        "Retention days": "Retention days",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Kartu ucapan ini tersedia sampai %1$s%2$s%3$s. Kemudian kartu ini akan dihapus."
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

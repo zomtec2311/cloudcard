@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Pateiktos sveikinimo kortelės saugomos {days} dienų. Tada jie bus ištrinti.",
         "Card management": "Kortelių tvarkymas",
         "Retention days of the sent cards": "Atsiųstų kortelių saugojimo dienos",
-        "Retention days": "Sandėliavimo dienos"
+        "Retention days": "Sandėliavimo dienos",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Atsisveikinimo kortelė yra prieinama iki %1$s%2$s%3$s. Kortelė bus ištrinta."
     },
     "pluralForm": "nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2);"
 }

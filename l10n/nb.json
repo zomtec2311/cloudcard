@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Sendte hilsenkort holdes i {days} dager. Da blir de slettet.",
         "Card management": "Korthåndtering",
         "Retention days of the sent cards": "Oppholdsdager av de sendte kortene",
-        "Retention days": "Oppholdsdager"
+        "Retention days": "Oppholdsdager",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Dette hilsenkortet er tilgjengelig til %1$s%2$s%3$s. Dette kortet vil bli slettet."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

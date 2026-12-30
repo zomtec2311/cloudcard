@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Ingediende wenskaarten worden {days} dagen bewaard. Dan worden ze verwijderd.",
         "Card management": "Kaartbeheer",
         "Retention days of the sent cards": "Bewaardagen van de verzonden kaarten",
-        "Retention days": "Bewaardagen"
+        "Retention days": "Bewaardagen",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Deze wenskaart is beschikbaar tot %1$s%2$s%3$s. Dan wordt deze kaart verwijderd."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

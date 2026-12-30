@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Lähetetyt tervehdyskortit säilytetään {days} päivää. Sitten ne poistetaan.",
         "Card management": "Korttien hallinta",
         "Retention days of the sent cards": "Lähetettyjen korttien säilytyspäivät",
-        "Retention days": "Säilyttämispäivät"
+        "Retention days": "Säilyttämispäivät",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Tämä tervehdyskortti on saatavilla kunnes %1$s%2$s%3$s. Sitten tämä kortti poistetaan."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

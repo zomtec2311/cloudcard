@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "A benyújtott üdvözlőlapokat {days} napig őrzik. Akkor töröljük őket.",
         "Card management": "Kártyakezelés",
         "Retention days of the sent cards": "A küldött kártyák megtartási napjai",
-        "Retention days": "Tartási napok"
+        "Retention days": "Tartási napok",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Ez az üdvözlőkártya elérhető %1$s%2$s%3$s-ig. Akkor ezt a kártyát töröljük."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

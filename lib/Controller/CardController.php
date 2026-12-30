@@ -30,6 +30,9 @@ namespace OCA\CloudCard\Controller;
 
 use OCA\CloudCard\Db\Card;
 use OCA\CloudCard\Db\CardMapper;
+use OCA\CloudCard\Db\Category;
+use OCA\CloudCard\Db\CategoryMapper;
+use OCA\CloudCard\Db\TemplateCategoryMapper;
 use OCA\CloudCard\Service\ImageService;
 use OCA\CloudCard\Service\MailService;
 use OCP\AppFramework\Controller;
@@ -54,6 +57,8 @@ class CardController extends Controller {
         private IRootFolder $rootFolder,
         private ImageService $imageService,
         private CardMapper $cardMapper,
+        private CategoryMapper $categoryMapper,
+        private TemplateCategoryMapper $templateCategoryMapper,
         private MailService $mailService,
         private ISecureRandom $random,
         private IAppConfig $config,
@@ -63,7 +68,28 @@ class CardController extends Controller {
 
     #[NoAdminRequired]
     public function listTemplates(): DataResponse {
-        return new DataResponse($this->imageService->listTemplates());
+        $map = $this->templateCategoryMapper->getMap();
+        $items = array_map(
+            static fn(string $filename) => [
+                'filename' => $filename,
+                'categoryId' => $map[$filename] ?? null,
+            ],
+            $this->imageService->listTemplates()
+        );
+        return new DataResponse($items);
+    }
+
+    #[NoAdminRequired]
+    public function listCategories(): DataResponse {
+        $rows = array_map(
+            static fn(Category $cat) => [
+                'id' => $cat->getId(),
+                'name' => $cat->getName(),
+                'sortOrder' => $cat->getSortOrder(),
+            ],
+            $this->categoryMapper->findAllOrdered()
+        );
+        return new DataResponse($rows);
     }
 
     #[NoAdminRequired]

@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Підібрані листівки зберігаються протягом {days} днів. Потім вони будуть видалені.",
         "Card management": "Управління картами",
         "Retention days of the sent cards": "Терміни затримання відправлених карток",
-        "Retention days": "Терміни затримки"
+        "Retention days": "Терміни затримки",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Ця листівка доступна до %1$s%2$s%3$s. Потім ця картка буде видалена."
     },
     "pluralForm": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
 }

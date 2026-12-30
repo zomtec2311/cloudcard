@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "提交的賀卡會保留{days}日。然後將被刪除。",
         "Card management": "信用卡管理",
         "Retention days of the sent cards": "已發送禮品卡的保留天數",
-        "Retention days": "保留天數"
+        "Retention days": "保留天數",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "此賀卡有效期至 %1$s%2$s%3$s。之後，此卡將被刪除。"
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "כרטיסי ברכה מוגשים למשך {days} ימים. ואז הם יימחקו.",
         "Card management": "ניהול כרטיסים",
         "Retention days of the sent cards": "ימי החזרה של הקלפים",
-        "Retention days": "ימים חוזרים"
+        "Retention days": "ימים חוזרים",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "כרטיס ברכה זה זמין עד %1$s%2$s%3$s. ואז הכרטיס הזה יימחק."
     },
     "pluralForm": "nplurals=3; plural=(n == 1) ? 0 : ((n == 2) ? 1 : 2);"
 }

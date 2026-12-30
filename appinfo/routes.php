@@ -38,5 +38,12 @@ return [
         ['name' => 'card#send', 'url' => '/api/cards/send', 'verb' => 'POST'],
         ['name' => 'public#view', 'url' => '/card/{token}', 'verb' => 'GET'],
         ['name' => 'public#image', 'url' => '/card/{token}/image', 'verb' => 'GET'],
+
+        ['name' => 'admin#listCategories', 'url' => '/api/admin/categories', 'verb' => 'GET'],
+        ['name' => 'admin#createCategory', 'url' => '/api/admin/categories', 'verb' => 'POST'],
+        ['name' => 'admin#deleteCategory', 'url' => '/api/admin/categories/{id}', 'verb' => 'DELETE'],
+        ['name' => 'admin#assignTemplateCategory', 'url' => '/api/admin/templates/{filename}/category', 'verb' => 'PUT'],
+        ['name' => 'card#listCategories', 'url' => '/api/categories', 'verb' => 'GET'],
+        ['name' => 'admin#reorderCategories', 'url' => '/api/admin/categories/reorder', 'verb' => 'PUT'],
     ],
 ];

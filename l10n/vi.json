@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Thẻ chào mừng được giữ trong {days} ngày. Rồi chúng sẽ bị xóa.",
         "Card management": "Quản lý thẻ",
         "Retention days of the sent cards": "Nhớ lại những ngày gởi thiệp",
-        "Retention days": "Những ngày nghỉ"
+        "Retention days": "Những ngày nghỉ",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Thẻ chào mừng này sẵn sàng cho đến %1$s%2$s%3$s. Sau đó lá bài này sẽ bị xóa."
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

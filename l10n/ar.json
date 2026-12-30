@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "وتحتفظ بطاقات المعايدة المقدمة لمدة {days} يوما. ثم سيتم حذفها.",
         "Card management": "إدارة البطاقات",
         "Retention days of the sent cards": "أيام الاحتفاظ بالبطاقات المرسلة",
-        "Retention days": "أيام الاستبقاء"
+        "Retention days": "أيام الاستبقاء",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "هذه البطاقة التحية متاحة حتى (سي زي دي) ثم ستحذف هذه البطاقة."
     },
     "pluralForm": "nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));"
 }

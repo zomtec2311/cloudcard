@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Esitatud tervituskaarte säilitatakse {days} päeva. Siis need kustutatakse.",
         "Card management": "Kaardihaldus",
         "Retention days of the sent cards": "Saadetud kaartide säilituspäevad",
-        "Retention days": "Säilitamispäevad"
+        "Retention days": "Säilitamispäevad",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "See tervituskaart on saadaval kuni %1$s%2$s%3$s-ni. Seejärel see kaart kustutatakse."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

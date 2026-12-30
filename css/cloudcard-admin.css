@@ -4,6 +4,42 @@
 	gap: 12px;
 	margin: 16px 0 24px;
 }
+.category-create-box {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin: 12px 0;
+}
+
+.order-input {
+	width: 110px;
+}
+
+.category-list {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	width: max-content;
+}
+
+.category-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 12px;
+	border: 1px solid var(--color-border);
+	border-radius: var(--border-radius);
+}
+
+.section-divider {
+	margin: 20px 0;
+	border: 0;
+	border-top: 1px solid var(--color-border);
+}
 
 .template-grid {
 	display: grid;
@@ -37,6 +73,33 @@
 	white-space: nowrap;
 	overflow: hidden;
 	text-overflow: ellipsis;
+}
+
+.category-row {
+	cursor: grab;
+	transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.category-row.is-dragging {
+	opacity: 0.45;
+	cursor: grabbing;
+}
+
+.category-row.is-drag-over {
+	border-top: 2px solid var(--color-primary-element);
+}
+
+.category-label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.drag-handle {
+	color: var(--color-text-maxcontrast);
+	user-select: none;
+	font-weight: bold;
+	padding-right: 4px;
 }
 
 #cloudcard_days {

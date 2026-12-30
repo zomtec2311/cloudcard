@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "Indsendt lykønskningskort opbevares i {days} dage. Så vil de blive slettet.",
         "Card management": "Korthåndtering",
         "Retention days of the sent cards": "Tilbageholdelsesdage for de sendte kort",
-        "Retention days": "Tilbageholdelsesdage"
+        "Retention days": "Tilbageholdelsesdage",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "Dette lykønskningskort er tilgængeligt indtil %1$s%2$s%3$s. Så vil dette kort blive slettet."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }

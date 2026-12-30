@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "เก็บ บัตร ทักทาย ไว้ {days} วัน. จากนั้นพวกเขาจะถูกลบ.",
         "Card management": "การจัดการการ์ด",
         "Retention days of the sent cards": "วันของการส่ง",
-        "Retention days": "เกิดขึ้นอีกวัน"
+        "Retention days": "เกิดขึ้นอีกวัน",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "บัตรอวยพรนี้ใช้ได้จนถึง %1$s%2$s%3$s จากนั้นบัตรนี้จะถูกลบ."
     },
     "pluralForm": "nplurals=1; plural=0;"
 }

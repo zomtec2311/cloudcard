@@ -33,6 +33,7 @@ use OCP\IURLGenerator;
 use OCP\IUserManager;
 use OCP\Mail\IMailer;
 use OCP\IL10N;
+use OCP\IAppConfig;
 
 class MailService {
     public function __construct(
@@ -41,6 +42,7 @@ class MailService {
         private IUserManager $userManager,
         private ImageService $imageService,
         private IL10N $l,
+        private IAppConfig $config,
     ) {
       $this->l = $l;
     }
@@ -97,6 +99,9 @@ class MailService {
     }
 
     private function buildLinkHtmlMail(string $senderName, string $cardUrl): string {
+        $days = max(0, (int)$this->config->getValueString('cloudcard', 'retention_days', '30'));
+        $now = time();
+        $expired = $now + ($days * 86400);
         $safeSender = htmlspecialchars($senderName, ENT_QUOTES, 'UTF-8');
         $safeUrl = htmlspecialchars($cardUrl, ENT_QUOTES, 'UTF-8');
 
@@ -116,6 +121,9 @@ class MailService {
           {$this->l->t('Open greeting card')}
           </a>
         </p>
+        <p style="margin: 28px 0;">
+          {$this->l->t('This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.', ['<strong>', $this->l->l('date', $expired), '</strong>'])}
+        </p>
       </td>
     </tr>
   </table>
@@ -125,6 +133,9 @@ HTML;
     }
 
     private function buildFullHtmlCard(string $senderName, string $text, string $imageSrc, string $cardUrl): string {
+        $days = max(0, (int)$this->config->getValueString('cloudcard', 'retention_days', '30'));
+        $now = time();
+        $expired = $now + ($days * 86400);
         $safeSender = htmlspecialchars($senderName, ENT_QUOTES, 'UTF-8');
         $safeText = nl2br(htmlspecialchars($text, ENT_QUOTES, 'UTF-8'));
         $safeImg = htmlspecialchars($imageSrc, ENT_QUOTES, 'UTF-8');
@@ -147,8 +158,13 @@ HTML;
       </td>
     </tr>
     <tr>
-      <td style="padding: 16px 32px; background-color: #fafafa; text-align: center; font-size: 12px; color: #888;">
+      <td style="padding:16px 32px 4px 32px; background-color: #fafafa; text-align: center; font-size: 12px; color: #888;">
         {$this->l->t('Is the image not displayed? %1$s%2$s%3$s Open card in browser%4$s', ['<a href="', $safeUrl, '" style="color: #0082c9;">', '</a>'])}
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 4px 32px 16px 32px; background-color: #fafafa; text-align: center; font-size: 12px; color: #888;">
+        {$this->l->t('This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.', ['<strong>', $this->l->l('date', $expired), '</strong>'])}
       </td>
     </tr>
   </table>

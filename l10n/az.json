@@ -13,7 +13,8 @@
         "Submitted greeting cards are kept for {days} days. Then they will be deleted.": "{days} gün əlavə pulsuz saxla Sonra onlar silinmək olacaq.",
         "Card management": "Kart idarəetmə",
         "Retention days of the sent cards": "Göndərilmiş kartların retention günləri",
-        "Retention days": "İdman günü"
+        "Retention days": "İdman günü",
+        "This greeting card is available until %1$s%2$s%3$s. Then this card will be  deleted.": "%1$s%2$s%3$s qeydiyyatdan keçirilir. Sonra bu kart silindi."
     },
     "pluralForm": "nplurals=2; plural=n != 1;"
 }
