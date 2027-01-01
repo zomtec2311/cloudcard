@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "نظم دسته ها را نمی توان نجات داد.",
     "Please select a category...": "لطفا یک دسته را انتخاب کنید ...",
     "Uncategorized": "بازیگران",
-    "Please select a category first.": "ابتدا یک دسته را انتخاب کنید."
+    "Please select a category first.": "ابتدا یک دسته را انتخاب کنید.",
+    "How to select templates": "چگونه قالب ها را انتخاب کنیم",
+    "Select templates as drop-down or buttons?": "قالب ها را به عنوان کشویی یا دکمه انتخاب کنید؟?",
+    "drop-down": "کاهش",
+    "buttons": "دکمه"
 },
 "nplurals=2; plural=(n != 1);");

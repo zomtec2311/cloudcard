@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Kategoriju secību neizdevās saglabāt.",
     "Please select a category...": "Lūdzu izvēlieties kategoriju...",
     "Uncategorized": "Neklasificēts",
-    "Please select a category first.": "Lūdzu vispirms izvēlieties kategoriju."
+    "Please select a category first.": "Lūdzu vispirms izvēlieties kategoriju.",
+    "How to select templates": "Kā izvēlēties sagataves",
+    "Select templates as drop-down or buttons?": "Izvēlieties sagataves kā nolaižamas vai pogas?",
+    "drop-down": "lejupvērsts",
+    "buttons": "pogas"
 },
 "nplurals=2; plural=(n != 1);");

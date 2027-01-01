@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Ordinea categoriilor nu a putut fi salvată.",
     "Please select a category...": "Alegeți o categorie...",
     "Uncategorized": "Necategorizate",
-    "Please select a category first.": "Alegeți prima categorie."
+    "Please select a category first.": "Alegeți prima categorie.",
+    "How to select templates": "Cum se selectează șabloane",
+    "Select templates as drop-down or buttons?": "Selectați șabloane ca drop-down sau butoane?",
+    "drop-down": "drop-down",
+    "buttons": "butoane"
 },
 "nplurals=2; plural=(n != 1);");

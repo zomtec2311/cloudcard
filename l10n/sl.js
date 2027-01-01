@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Vrstni red kategorij ni bil shranjen.",
     "Please select a category...": "Izberite kategorijo...",
     "Uncategorized": "Nekategorizirane",
-    "Please select a category first.": "Najprej izberite kategorijo."
+    "Please select a category first.": "Najprej izberite kategorijo.",
+    "How to select templates": "Kako izbrati predloge",
+    "Select templates as drop-down or buttons?": "Izberite predloge kot spust ali gumbe?",
+    "drop-down": "spust",
+    "buttons": "gumbi"
 },
 "nplurals=2; plural=(n != 1);");

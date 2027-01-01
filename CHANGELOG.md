@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+### Added
+- Settings: Templates as drop-down or buttons
+- **l10n**: added translation phrases
+
 ## 1.0.5
 
 ### Added

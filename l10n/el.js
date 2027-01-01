@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Η τάξη των κατηγοριών δεν μπόρεσε να σωθεί.",
     "Please select a category...": "Παρακαλώ επιλέξτε μια κατηγορία...",
     "Uncategorized": "Χωρίς κατηγοριοποίηση",
-    "Please select a category first.": "Παρακαλώ επιλέξτε μια κατηγορία πρώτα."
+    "Please select a category first.": "Παρακαλώ επιλέξτε μια κατηγορία πρώτα.",
+    "How to select templates": "Πώς να επιλέξετε πρότυπα",
+    "Select templates as drop-down or buttons?": "Επιλέξτε πρότυπα ως drop-down ή κουμπιά?",
+    "drop-down": "πτώση-κάτω",
+    "buttons": "κουμπιά"
 },
 "nplurals=2; plural=(n != 1);");

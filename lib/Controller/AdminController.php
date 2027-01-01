@@ -59,6 +59,7 @@ class AdminController extends Controller {
         return new DataResponse([
             'retentionDays' => (int)$this->config->getValueString('cloudcard', 'retention_days', '30'),
             'templates' => $this->imageService->listTemplates(),
+            'catmenu' => (boolean)$this->config->getValueBool('cloudcard', 'catmenu', false),
         ]);
     }
 
@@ -73,6 +74,29 @@ class AdminController extends Controller {
         $this->config->setValueString('cloudcard', 'retention_days', (string)$days);
 
         return new DataResponse(['retentionDays' => $days]);
+    }
+
+    public function saveSetting(string $who, string $what, $value): DataResponse {
+        switch ($what) {
+            case 'boolean':
+                $value = ($value === 'true') ? true:false;
+                $this->config->setValueBool('cloudcard', $who, $value);
+                break;
+            case 'integer':
+                $value = (int)$value;
+                $this->config->setValueInt('cloudcard', $who, $value);
+                break;
+            default:
+                return new DataResponse([
+                    'message' => 'invalid call',
+        ]);
+            }
+
+        return new DataResponse([
+            'who' => $who,
+            'what' => $what,
+            'value' => $value,
+        ]);
     }
 
     public function listTemplates(): DataResponse {

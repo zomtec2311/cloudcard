@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Không thể lưu thứ tự phân loại.",
     "Please select a category...": "Hãy chọn phân loại...",
     "Uncategorized": "Chưa phân loại",
-    "Please select a category first.": "Hãy chọn phân loại trước."
+    "Please select a category first.": "Hãy chọn phân loại trước.",
+    "How to select templates": "Cách chọn mẫu",
+    "Select templates as drop-down or buttons?": "Chọn mẫu dạng thả xuống hay nút?",
+    "drop-down": "thả xuống",
+    "buttons": "nút"
 },
 "nplurals=2; plural=(n != 1);");

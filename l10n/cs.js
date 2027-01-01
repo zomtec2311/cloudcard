@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Pořadí kategorií nebylo možné uložit.",
     "Please select a category...": "Prosím vyberte kategorii...",
     "Uncategorized": "Nezařazené",
-    "Please select a category first.": "Nejprve vyberte kategorii."
+    "Please select a category first.": "Nejprve vyberte kategorii.",
+    "How to select templates": "Jak vybrat šablony",
+    "Select templates as drop-down or buttons?": "Vybrat šablony jako padající dolů nebo tlačítka?",
+    "drop-down": "drop- down",
+    "buttons": "tlačítka"
 },
 "nplurals=2; plural=(n != 1);");

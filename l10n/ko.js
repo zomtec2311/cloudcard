@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "범주의 주문은 저장되지 않을 수 있습니다.",
     "Please select a category...": "자주 묻는 질문.",
     "Uncategorized": "분류되지 않음",
-    "Please select a category first.": "첫 번째 카테고리를 선택하십시오."
+    "Please select a category first.": "첫 번째 카테고리를 선택하십시오.",
+    "How to select templates": "템플릿을 선택하는 방법",
+    "Select templates as drop-down or buttons?": "드롭다운 또는 버튼으로 템플릿을 선택합니까?",
+    "drop-down": "드롭다운",
+    "buttons": "기타 제품"
 },
 "nplurals=2; plural=(n != 1);");

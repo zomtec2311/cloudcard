@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Kategorilerin siparişi kurtarılamaz.",
     "Please select a category...": "Lütfen bir kategori seçin...",
     "Uncategorized": "Uncategorized",
-    "Please select a category first.": "Lütfen önce bir kategori seçin."
+    "Please select a category first.": "Lütfen önce bir kategori seçin.",
+    "How to select templates": "Şablonları nasıl seçilir",
+    "Select templates as drop-down or buttons?": "Ayrılma veya düğmeler olarak şablonları seçin?",
+    "drop-down": "damla-down",
+    "buttons": "düğme"
 },
 "nplurals=2; plural=(n != 1);");

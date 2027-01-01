@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Urutan kategori tidak dapat disimpan.",
     "Please select a category...": "Silakan pilih suatu kategori...",
     "Uncategorized": "Tidak dikategorikan",
-    "Please select a category first.": "Silakan pilih kategori terlebih dahulu."
+    "Please select a category first.": "Silakan pilih kategori terlebih dahulu.",
+    "How to select templates": "Bagaimana memilih template",
+    "Select templates as drop-down or buttons?": "Pilih template sebagai drop-down atau tombol?",
+    "drop-down": "drop-down",
+    "buttons": "tombol"
 },
 "nplurals=2; plural=(n != 1);");

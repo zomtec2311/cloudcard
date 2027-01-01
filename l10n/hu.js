@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "A kategóriák sorrendjét nem lehetett megmenteni.",
     "Please select a category...": "Válasszon ki egy kategóriát...",
     "Uncategorized": "Nem kategorizált",
-    "Please select a category first.": "Válasszon ki egy kategóriát először."
+    "Please select a category first.": "Válasszon ki egy kategóriát először.",
+    "How to select templates": "A sablonok kiválasztása",
+    "Select templates as drop-down or buttons?": "Válassza ki a sablonok, mint a drop-down vagy gombok?",
+    "drop-down": "csepp- down",
+    "buttons": "gombok"
 },
 "nplurals=2; plural=(n != 1);");

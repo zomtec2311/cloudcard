@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Ezin izan da kategorien ordena gorde.",
     "Please select a category...": "Hautatu kategoria bat...",
     "Uncategorized": "Kategorizatu gabe",
-    "Please select a category first.": "Hautatu kategoria bat lehenik."
+    "Please select a category first.": "Hautatu kategoria bat lehenik.",
+    "How to select templates": "Txantiloiak nola hautatu",
+    "Select templates as drop-down or buttons?": "Hautatu txantiloiak goitibeherako edo botoi gisa?",
+    "drop-down": "behera",
+    "buttons": "botoiak"
 },
 "nplurals=2; plural=(n != 1);");

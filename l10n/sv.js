@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Order av kategorier kan inte sparas.",
     "Please select a category...": "Välj en kategori...",
     "Uncategorized": "Okategoriserad",
-    "Please select a category first.": "Välj en kategori först."
+    "Please select a category first.": "Välj en kategori först.",
+    "How to select templates": "Hur man väljer mallar",
+    "Select templates as drop-down or buttons?": "Välj mallar som drop-down eller knappar?",
+    "drop-down": "drop-down",
+    "buttons": "knappar"
 },
 "nplurals=2; plural=(n != 1);");

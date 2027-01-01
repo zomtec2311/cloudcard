@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Порядок категорий спасти не удалось.",
     "Please select a category...": "Пожалуйста, выберите категорию...",
     "Uncategorized": "Некатегоризированный",
-    "Please select a category first.": "Сначала выберите категорию."
+    "Please select a category first.": "Сначала выберите категорию.",
+    "How to select templates": "Как выбрать шаблоны",
+    "Select templates as drop-down or buttons?": "Выберите шаблоны в виде выпадающих или кнопок?",
+    "drop-down": "выпадающий",
+    "buttons": "кнопки"
 },
 "nplurals=2; plural=(n != 1);");

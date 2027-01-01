@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "無法儲存類別的順序。",
     "Please select a category...": "請選擇一個類別……",
     "Uncategorized": "未分類",
-    "Please select a category first.": "請先選擇一個類別。"
+    "Please select a category first.": "請先選擇一個類別。",
+    "How to select templates": "如何選擇範本",
+    "Select templates as drop-down or buttons?": "選擇範本作為下拉式選單或按鈕？",
+    "drop-down": "[DROP-DOWN]",
+    "buttons": "按键"
 },
 "nplurals=2; plural=(n != 1);");

@@ -45,5 +45,6 @@ return [
         ['name' => 'admin#assignTemplateCategory', 'url' => '/api/admin/templates/{filename}/category', 'verb' => 'PUT'],
         ['name' => 'card#listCategories', 'url' => '/api/categories', 'verb' => 'GET'],
         ['name' => 'admin#reorderCategories', 'url' => '/api/admin/categories/reorder', 'verb' => 'PUT'],
+        ['name' => 'admin#saveSetting', 'url' => '/api/admin/setsetting/{who}/{what}/{value}', 'verb' => 'PUT'],
     ],
 ];

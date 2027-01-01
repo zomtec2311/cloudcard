@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Редът от категории не може да бъде записан.",
     "Please select a category...": "Моля, изберете категория...",
     "Uncategorized": "Без категория",
-    "Please select a category first.": "Моля изберете първо категория."
+    "Please select a category first.": "Моля изберете първо категория.",
+    "How to select templates": "Как да изберете шаблони",
+    "Select templates as drop-down or buttons?": "Изберете шаблони като падащи или бутони?",
+    "drop-down": "спускане",
+    "buttons": "бутони"
 },
 "nplurals=2; plural=(n != 1);");

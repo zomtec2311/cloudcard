@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "לא ניתן להציל סדר קטגוריות.",
     "Please select a category...": "אנא בחרו קטגוריה...",
     "Uncategorized": "Uncategorized",
-    "Please select a category first.": "קודם כל בחר קטגוריה."
+    "Please select a category first.": "קודם כל בחר קטגוריה.",
+    "How to select templates": "כיצד לבחור תבניות",
+    "Select templates as drop-down or buttons?": "בחר תבניות כמו טיפות או כפתורים?",
+    "drop-down": "ירידה",
+    "buttons": "כפתורים"
 },
 "nplurals=2; plural=(n != 1);");

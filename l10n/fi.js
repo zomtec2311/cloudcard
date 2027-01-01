@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Luokan järjestystä ei voitu tallentaa.",
     "Please select a category...": "Valitse kategoria...",
     "Uncategorized": "Luokittelematon",
-    "Please select a category first.": "Valitse ensin kategoria."
+    "Please select a category first.": "Valitse ensin kategoria.",
+    "How to select templates": "Miten valita malleja",
+    "Select templates as drop-down or buttons?": "Valitse malleja pudotus-down tai painikkeet?",
+    "drop-down": "pudotus",
+    "buttons": "painikkeet"
 },
 "nplurals=2; plural=(n != 1);");

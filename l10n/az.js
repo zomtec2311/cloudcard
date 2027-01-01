@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Kateqoriyalar sifariş edilə bilər.",
     "Please select a category...": "Bir kateqoriya seçin...",
     "Uncategorized": "Elanlar",
-    "Please select a category first.": "Birinci kateqoriya seçin."
+    "Please select a category first.": "Birinci kateqoriya seçin.",
+    "How to select templates": "Şablonları necə seçin",
+    "Select templates as drop-down or buttons?": "Açıq və ya düymə kimi şablonları seçin?",
+    "drop-down": "yuxarı",
+    "buttons": "buttons"
 },
 "nplurals=2; plural=(n != 1);");

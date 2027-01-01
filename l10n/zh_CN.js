@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "分类顺序无法保存 .",
     "Please select a category...": "请选择一个类别...",
     "Uncategorized": "未分类",
-    "Please select a category first.": "请先选择一个类别 ."
+    "Please select a category first.": "请先选择一个类别 .",
+    "How to select templates": "如何选择模板",
+    "Select templates as drop-down or buttons?": "选择模板为下放或按钮 ?",
+    "drop-down": "降级",
+    "buttons": "按钮"
 },
 "nplurals=2; plural=(n != 1);");

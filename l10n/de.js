@@ -62,8 +62,12 @@ OC.L10N.register(
     "Assignment failed.": "Die Zuweisung ist fehlgeschlagen.",
     "Order of categories stored.": "Reihenfolge der gespeicherten Kategorien.",
     "Order of categories could not be saved.": "Die Reihenfolge der Kategorien konnte nicht gespeichert werden.",
-    "Please select a category...": "Bitte wählen Sie eine Kategorie...",
+    "Please select a category...": "Bitte eine Kategorie wählen...",
     "Uncategorized": "Nicht kategorisiert",
-    "Please select a category first.": "Bitte zuerst eine Kategorie auswählen."
+    "Please select a category first.": "Bitte zuerst eine Kategorie auswählen.",
+    "How to select templates": "Wie Vorlagen auswählen",
+    "Select templates as drop-down or buttons?": "Vorlagen mit Dropdown oder Buttons auswählen?",
+    "drop-down": "Dropdown",
+    "buttons": "Buttons"
 },
 "nplurals=2; plural=(n != 1);");

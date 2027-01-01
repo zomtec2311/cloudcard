@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Rækkefølgen af kategorier kunne ikke gemmes.",
     "Please select a category...": "Vælg en kategori...",
     "Uncategorized": "Ikke kategoriseret",
-    "Please select a category first.": "Vælg en kategori først."
+    "Please select a category first.": "Vælg en kategori først.",
+    "How to select templates": "Sådan vælges skabeloner",
+    "Select templates as drop-down or buttons?": "Vælg skabeloner som drop- down eller knapper?",
+    "drop-down": "drop-down",
+    "buttons": "knapper"
 },
 "nplurals=2; plural=(n != 1);");

@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "De volgorde van de categorieën kon niet worden opgeslagen.",
     "Please select a category...": "Selecteer een categorie...",
     "Uncategorized": "Niet-gecategoriseerd",
-    "Please select a category first.": "Selecteer eerst een categorie."
+    "Please select a category first.": "Selecteer eerst een categorie.",
+    "How to select templates": "Hoe sjablonen te selecteren",
+    "Select templates as drop-down or buttons?": "Selecteer sjablonen als drop-down of knoppen?",
+    "drop-down": "drop-down",
+    "buttons": "knoppen"
 },
 "nplurals=2; plural=(n != 1);");

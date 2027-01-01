@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "カテゴリの注文は保存できません.",
     "Please select a category...": "カテゴリを選択してください...",
     "Uncategorized": "カテゴリー",
-    "Please select a category first.": "まずはカテゴリを選択してください."
+    "Please select a category first.": "まずはカテゴリを選択してください.",
+    "How to select templates": "テンプレートを選択する方法",
+    "Select templates as drop-down or buttons?": "テンプレートをドロップダウンまたはボタンとして選択しますか?",
+    "drop-down": "ドロップダウン",
+    "buttons": "ボタン"
 },
 "nplurals=2; plural=(n != 1);");

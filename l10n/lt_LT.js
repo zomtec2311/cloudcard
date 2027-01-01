@@ -53,8 +53,8 @@ OC.L10N.register(
     "Pulling for sorting": "Rūšiavimui skirtos ankštinės daržovės",
     "Order of category: {order}": "Kategorijos eilės tvarka: {order}",
     "No category": "Nr kategorija",
-    "Categories could not be loaded.": "NAME OF TRANSLATORS.",
-    "Category created.": "NAME OF TRANSLATORS.",
+    "Categories could not be loaded.": "Categories could not be loaded.",
+    "Category created.": "Category created.",
     "Category could not be created.": "Kategorijos nepavyko sukurti.",
     "Category deleted": "Išbraukta kategorija",
     "Category could not be deleted.": "Kategorijos nepavyko ištrinti.",
@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Kategorijų eilės įrašyti nepavyko.",
     "Please select a category...": "Prašome pasirinkti kategoriją...",
     "Uncategorized": "Nekategorizuota",
-    "Please select a category first.": "Prašome pirmiausia pasirinkti kategoriją."
+    "Please select a category first.": "Prašome pirmiausia pasirinkti kategoriją.",
+    "How to select templates": "How to select templates",
+    "Select templates as drop-down or buttons?": "Select templates as drop-down or buttons?",
+    "drop-down": "žemyn",
+    "buttons": "mygtukai"
 },
 "nplurals=2; plural=(n != 1);");

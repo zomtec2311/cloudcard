@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Kategooriate järjekorda ei õnnestunud salvestada.",
     "Please select a category...": "Palun vali kategooria...",
     "Uncategorized": "Kategoriseerimata",
-    "Please select a category first.": "Palun vali kõigepealt kategooria."
+    "Please select a category first.": "Palun vali kõigepealt kategooria.",
+    "How to select templates": "Kuidas valida malle",
+    "Select templates as drop-down or buttons?": "Vali mallid rippmenüüna või nuppudena?",
+    "drop-down": "kukutamine",
+    "buttons": "nööpe"
 },
 "nplurals=2; plural=(n != 1);");

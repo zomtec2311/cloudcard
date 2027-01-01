@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "ولا يمكن إنقاذ ترتيب الفئات.",
     "Please select a category...": "رجاءً إختارْ a فئة...",
     "Uncategorized": "غير مصنفة",
-    "Please select a category first.": "يرجى اختيار فئة أولا."
+    "Please select a category first.": "يرجى اختيار فئة أولا.",
+    "How to select templates": "كيفية اختيار النماذج",
+    "Select templates as drop-down or buttons?": "نباتات مختارة كإسقاط أو أزرار؟?",
+    "drop-down": "هبوط",
+    "buttons": "الأزرار"
 },
 "nplurals=2; plural=(n != 1);");

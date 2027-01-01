@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "L'ordre des catégories ne pouvait pas être sauvegardé.",
     "Please select a category...": "Veuillez sélectionner une catégorie...",
     "Uncategorized": "Non classé",
-    "Please select a category first.": "Veuillez d'abord sélectionner une catégorie."
+    "Please select a category first.": "Veuillez d'abord sélectionner une catégorie.",
+    "How to select templates": "Comment sélectionner les modèles",
+    "Select templates as drop-down or buttons?": "Sélectionnez des modèles comme déroulant ou des boutons?",
+    "drop-down": "déroulant",
+    "buttons": "boutons"
 },
 "nplurals=2; plural=(n != 1);");

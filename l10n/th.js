@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "ไม่สามารถบันทึกลําดับของหมวดหมู่ได้.",
     "Please select a category...": "โปรดเลือกหมวดหมู่...",
     "Uncategorized": "ยังไม่กําหนดค่า",
-    "Please select a category first.": "โปรดเลือกหมวดหมู่ก่อน."
+    "Please select a category first.": "โปรดเลือกหมวดหมู่ก่อน.",
+    "How to select templates": "เลือกแม่แบบ",
+    "Select templates as drop-down or buttons?": "เลือกแม่แบบเป็นปุ่มวางหรือปุ่ม?",
+    "drop-down": "เลื่อนลงมา",
+    "buttons": "ปุ่ม"
 },
 "nplurals=2; plural=(n != 1);");

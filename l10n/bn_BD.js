@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "বিভাগের অনুক্রম সংরক্ষণ করতে ব্যর্থ ।.",
     "Please select a category...": "অনুগ্রহ করে একটি শ্রেণী নির্বাচন করুন...",
     "Uncategorized": "বিচ্ছিন্ন করা হচ্ছে",
-    "Please select a category first.": "অনুগ্রহ করে প্রথম শ্রেণী নির্বাচন করুন ।."
+    "Please select a category first.": "অনুগ্রহ করে প্রথম শ্রেণী নির্বাচন করুন ।.",
+    "How to select templates": "কিভাবে টেমপ্লেট নির্বাচন করতে হবে",
+    "Select templates as drop-down or buttons?": "প্রস্থ (প)?",
+    "drop-down": "ড্রপ- ডাউন",
+    "buttons": "বোতাম"
 },
 "nplurals=2; plural=(n != 1);");

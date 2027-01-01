@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Ordo de kategorioj ne povus esti savita.",
     "Please select a category...": "Bonvolu elekti kategorion...",
     "Uncategorized": "Uncategorized",
-    "Please select a category first.": "Bonvolu elekti kategorion unue."
+    "Please select a category first.": "Bonvolu elekti kategorion unue.",
+    "How to select templates": "Kiel elekti ŝablonojn",
+    "Select templates as drop-down or buttons?": "Selektu ŝablonojn kiel guto aŭ butonoj?",
+    "drop-down": "guto-malsupren",
+    "buttons": "butonoj"
 },
 "nplurals=2; plural=(n != 1);");

@@ -64,6 +64,10 @@ OC.L10N.register(
     "Order of categories could not be saved.": "Замовлення категорій не можна зберігати.",
     "Please select a category...": "Виберіть категорію.",
     "Uncategorized": "Без категорії",
-    "Please select a category first.": "Виберіть категорію."
+    "Please select a category first.": "Виберіть категорію.",
+    "How to select templates": "Як вибрати шаблони",
+    "Select templates as drop-down or buttons?": "Виберіть шаблони як випадання або кнопки?",
+    "drop-down": "скидання",
+    "buttons": "гудзики"
 },
 "nplurals=2; plural=(n != 1);");
